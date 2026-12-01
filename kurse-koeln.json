@@ -1,14 +1,5 @@
 [
   {
-    "id": "23126-008",
-    "title": "Ganztägige Präventionsschulung für Leitungskräfte (schutz- oder hilfebedürftige Erwachsene)",
-    "date": "2026-11-30",
-    "place": "CaritasCampus Georgstr. 7 50676 Köln",
-    "fee": "Intern: 130.00 Extern: 160.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=4995"
-  },
-  {
     "id": "24526-004",
     "title": "Kompetente Gesprächsführung",
     "date": "2026-12-01",
@@ -497,7 +488,7 @@
   {
     "id": "23722-003",
     "title": "Online-Seminar: Professionelle Organisation und Moderation von Gruppen und Teams",
-    "date": "2026-12-31",
+    "date": "2027-12-31",
     "place": "Online-Seminar - nur im Internet",
     "fee": "Intern: 195.00 Extern: 230.00",
     "status": "Angebot buchbar",
@@ -506,7 +497,7 @@
   {
     "id": "23722-004",
     "title": "Online-Seminar: Mit Selbst-, Stress- und Zeitmanagement ins innere Gleichgewicht",
-    "date": "2026-12-31",
+    "date": "2027-12-31",
     "place": "Online-Seminar - nur im Internet",
     "fee": "Intern: 240.00 Extern: 280.00",
     "status": "Angebot buchbar",
@@ -515,7 +506,7 @@
   {
     "id": "23722-005",
     "title": "Online-Seminar: Achtsamkeit und Selbstfürsorge",
-    "date": "2026-12-31",
+    "date": "2027-12-31",
     "place": "Online-Seminar - nur im Internet",
     "fee": "Intern: 250.00 Extern: 280.00",
     "status": "Angebot buchbar",
@@ -524,7 +515,7 @@
   {
     "id": "23722-017",
     "title": "Online-Seminar: Basiswissen Demenz",
-    "date": "2026-12-31",
+    "date": "2027-12-31",
     "place": "Online-Seminar - nur im Internet",
     "fee": "Intern: 250.00 Extern: 280.00",
     "status": "Angebot buchbar",
@@ -533,29 +524,11 @@
   {
     "id": "23722-019",
     "title": "Online-Seminar: Basiswissen Palliative Care",
-    "date": "2026-12-31",
+    "date": "2027-12-31",
     "place": "Online-Seminar - nur im Internet",
     "fee": "Intern: 250.00 Extern: 280.00",
     "status": "Angebot buchbar",
     "url": "https://www.caritas-campus.de/detail.php?nr=1529"
-  },
-  {
-    "id": "23722-024",
-    "title": "Online-Seminar: Als Leitung effektiv arbeiten in digitalen Zeiten",
-    "date": "2026-12-31",
-    "place": "Online-Seminar - nur im Internet",
-    "fee": "Intern: 250.00 Extern: 280.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=1541"
-  },
-  {
-    "id": "23722-026",
-    "title": "Online-Seminar: Agile Haltung und agile Methoden verstehen und ausprobieren",
-    "date": "2026-12-31",
-    "place": "Online-Seminar - nur im Internet",
-    "fee": "Intern: 90.00 Extern: 110.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=1558"
   },
   {
     "id": "23722-027",
@@ -594,213 +567,6 @@
     "url": "https://www.caritas-campus.de/detail.php?nr=1563"
   },
   {
-    "id": "23722-031",
-    "title": "Online-Seminar: Als Praxisanleitung auch tiefgreifenden, langanhaltenden Konflikten gewachsen sein (6 bis 8 Stunden)",
-    "date": "2026-12-31",
-    "place": "Online-Seminar - nur im Internet",
-    "fee": "Intern: 230.00 Extern: 250.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=1565"
-  },
-  {
-    "id": "23722-032",
-    "title": "Online-Seminar: Als Praxisanleitung Lern- und Praxisaufgaben souverän erstellen und sicher begleiten (6 bis 8 Stunden)",
-    "date": "2026-12-31",
-    "place": "Online-Seminar - nur im Internet",
-    "fee": "Intern: 230.00 Extern: 250.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=1566"
-  },
-  {
-    "id": "23722-033",
-    "title": "Online-Seminar: Als Praxisanleitung den Ausbildungsnachweis im Blick haben (6 bis 8 Stunden)",
-    "date": "2026-12-31",
-    "place": "Online-Seminar - nur im Internet",
-    "fee": "Intern: 230.00 Extern: 250.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=1567"
-  },
-  {
-    "id": "23722-054",
-    "title": "Online-Seminar: Als Praxisanleitung fit bleiben mit den Themen Konfliktbearbeitung, Praxisaufgaben erstellen, Ausbildungsnachweis",
-    "date": "2026-12-31",
-    "place": "Online-Seminar - nur im Internet",
-    "fee": "Intern: 430.00 Extern: 460.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=1800"
-  },
-  {
-    "id": "23722-055",
-    "title": "Online-Seminar: Basiswissen Diabetes",
-    "date": "2026-12-31",
-    "place": "Online-Seminar - nur im Internet",
-    "fee": "Intern: 250.00 Extern: 280.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=1843"
-  },
-  {
-    "id": "23722-057",
-    "title": "Online-Seminar: TaiJi-QiGong lernen",
-    "date": "2026-12-31",
-    "place": "Online-Seminar - nur im Internet",
-    "fee": "Intern: 250.00 Extern: 280.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=1845"
-  },
-  {
-    "id": "23722-058",
-    "title": "Online-Seminar: Gesund führen",
-    "date": "2026-12-31",
-    "place": "Online-Seminar - nur im Internet",
-    "fee": "Intern: 160.00 Extern: 205.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=1846"
-  },
-  {
-    "id": "23722-059",
-    "title": "Online-Seminar: Als Praxisanleitung fit bleiben mit den Themen Generalistik, richtig anleiten",
-    "date": "2026-12-31",
-    "place": "Online-Seminar - nur im Internet",
-    "fee": "Intern: 430.00 Extern: 460.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=1847"
-  },
-  {
-    "id": "23722-062",
-    "title": "Online-Seminar: Demenz – Als Betreuungskraft dementiell veränderte Personen begleiten",
-    "date": "2026-12-31",
-    "place": "Online-Seminar - nur im Internet",
-    "fee": "Intern: 150.00 Extern: 170.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=2740"
-  },
-  {
-    "id": "23722-063",
-    "title": "Online-Seminar: Als Betreuungskraft Resilienz einüben",
-    "date": "2026-12-31",
-    "place": "Online-Seminar - nur im Internet",
-    "fee": "Intern: 150.00 Extern: 170.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=2741"
-  },
-  {
-    "id": "23722-064",
-    "title": "Online-Seminar: Würdevolle Begleitung Sterbender als Betreuungskraft",
-    "date": "2026-12-31",
-    "place": "Online-Seminar - nur im Internet",
-    "fee": "Intern: 150.00 Extern: 170.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=2742"
-  },
-  {
-    "id": "23722-065",
-    "title": "Online-Seminar: Als Betreuungskraft Rolle, Aufgaben und Beziehungsgestaltung im Team reflektieren",
-    "date": "2026-12-31",
-    "place": "Online-Seminar - nur im Internet",
-    "fee": "Intern: 150.00 Extern: 170.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=2743"
-  },
-  {
-    "id": "23722-066",
-    "title": "Online-Seminar: Als Betreuungskraft gewaltfrei kommunizieren",
-    "date": "2026-12-31",
-    "place": "Online-Seminar - nur im Internet",
-    "fee": "Intern: 150.00 Extern: 170.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=2744"
-  },
-  {
-    "id": "23722-067",
-    "title": "Online-Seminar: Onkologisch erkrankte Menschen gut begleiten als Betreuungskraft",
-    "date": "2026-12-31",
-    "place": "Online-Seminar - nur im Internet",
-    "fee": "Intern: 150.00 Extern: 170.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=2745"
-  },
-  {
-    "id": "23722-068",
-    "title": "Online-Seminar: Umgang mit Biografien und Identitäten als Betreuungskraft",
-    "date": "2026-12-31",
-    "place": "Online-Seminar - nur im Internet",
-    "fee": "Intern: 150.00 Extern: 170.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=2746"
-  },
-  {
-    "id": "23722-069",
-    "title": "Online-Seminar: Wie mich Glaube und Spiritualität als Betreuungskraft stärken",
-    "date": "2026-12-31",
-    "place": "Online-Seminar - nur im Internet",
-    "fee": "Intern: 150.00 Extern: 170.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=2747"
-  },
-  {
-    "id": "23722-070",
-    "title": "Online-Seminar: Als Betreuungskraft mit Biografien, Krankheit und Sterben umgehen",
-    "date": "2026-12-31",
-    "place": "Online-Seminar - nur im Internet",
-    "fee": "Intern: 380.00 Extern: 410.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=2748"
-  },
-  {
-    "id": "23722-071",
-    "title": "Online-Seminar: Als Betreuungskraft Ich-Stärke und Konfliktarbeit verbessern",
-    "date": "2026-12-31",
-    "place": "Online-Seminar - nur im Internet",
-    "fee": "Intern: 380.00 Extern: 410.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=2749"
-  },
-  {
-    "id": "23722-073",
-    "title": "Online-Seminar: Als Praxisanleitung gelassen und resilient bleiben (6 bis 8 Stunden)",
-    "date": "2026-12-31",
-    "place": "Online-Seminar - nur im Internet",
-    "fee": "Intern: 230.00 Extern: 250.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=2843"
-  },
-  {
-    "id": "23722-074",
-    "title": "Online-Seminar: Als Praxisanleitung mit Biografiearbeit beschäftigen (6 bis 8 Stunden)",
-    "date": "2026-12-31",
-    "place": "Online-Seminar - nur im Internet",
-    "fee": "Intern: 230.00 Extern: 250.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=2844"
-  },
-  {
-    "id": "24322-036",
-    "title": "Das Kirchenjahr in der Kita – Online-Seminar",
-    "date": "2026-12-31",
-    "place": "Online-Seminar - nur im Internet",
-    "fee": "Intern: 100.00 Extern: 135.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=2847"
-  },
-  {
-    "id": "23722-076",
-    "title": "Online-Seminar: Als Praxisanleitung gewaltfrei kommunizieren (6 bis 8 Stunden)",
-    "date": "2026-12-31",
-    "place": "Online-Seminar - nur im Internet",
-    "fee": "Intern: 230.00 Extern: 250.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=2938"
-  },
-  {
-    "id": "23723-002",
-    "title": "Online-Seminar: Verantwortungsvoller Umgang mit Glücksspielgästen in gastronomischen Einrichtungen mit Geldspielgeräten",
-    "date": "2026-12-31",
-    "place": "Online-Seminar - nur im Internet",
-    "fee": "Intern: 65.45 Extern: 65.45",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=3612"
-  },
-  {
     "id": "23724-001",
     "title": "Blended Learning: Essstörungen kreativ vorbeugen und überwinden",
     "date": "2026-12-31",
@@ -830,56 +596,20 @@
   {
     "id": "26324-004",
     "title": "Online-Seminar: Prävention sexualisierter Gewalt",
-    "date": "2026-12-31",
+    "date": "2027-12-31",
     "place": "Online-Seminar - nur im Internet",
     "fee": "Intern: 40.00 Extern: 60.00",
     "status": "Angebot buchbar",
     "url": "https://www.caritas-campus.de/detail.php?nr=4629"
   },
   {
-    "id": "26324-005",
-    "title": "Blended Learning: Prävention (sexualisierter) Gewalt in der Kinder-, Jugend- und Familienhilfe – BASIS PLUS",
-    "date": "2026-12-31",
-    "place": "",
-    "fee": "Intern: 40.00 Extern: 60.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=4630"
-  },
-  {
     "id": "26324-006",
     "title": "Blended Learning: Prävention (sexualisierter) Gewalt in der Kinder-, Jugend- und Familienhilfe – INTENSIV",
-    "date": "2026-12-31",
+    "date": "2027-12-31",
     "place": "Blended Learning - Online und in Präsenz",
     "fee": "Intern: 50.00 Extern: 70.00",
     "status": "Angebot buchbar",
     "url": "https://www.caritas-campus.de/detail.php?nr=4631"
-  },
-  {
-    "id": "26324-008",
-    "title": "Blended Learning: Prävention (sexualisierter) Gewalt in der Alten-, Behinderten- und Gesundheitshilfe – BASIS PLUS",
-    "date": "2026-12-31",
-    "place": "Blended Learning - Online und in Präsenz",
-    "fee": "Intern: 40.00 Extern: 60.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=4633"
-  },
-  {
-    "id": "26324-009",
-    "title": "Blended Learning: Prävention (sexualisierter) Gewalt in der Alten-, Behinderten- und Gesundheitshilfe – INTENSIV",
-    "date": "2026-12-31",
-    "place": "Blended Learning - Online und in Präsenz",
-    "fee": "Intern: 50.00 Extern: 70.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=4634"
-  },
-  {
-    "id": "26324-010",
-    "title": "Blended Learning: Prävention (sexualisierter) Gewalt in der Alten-, Behinderten- und Gesundheitshilfe – INTENSIV FÜR LEITUNG",
-    "date": "2026-12-31",
-    "place": "Blended Learning - Online und in Präsenz",
-    "fee": "Intern: 80.00 Extern: 100.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=4635"
   },
   {
     "id": "26324-011",
@@ -891,42 +621,6 @@
     "url": "https://www.caritas-campus.de/detail.php?nr=4636"
   },
   {
-    "id": "26324-012",
-    "title": "Blended Learning: Prävention (sexualisierter) Gewalt in der Kinder-, Jugend- und Familienhilfe – INTENSIV FÜR LEITUNG",
-    "date": "2026-12-31",
-    "place": "Blended Learning - Online und in Präsenz",
-    "fee": "Intern: 80.00 Extern: 100.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=4675"
-  },
-  {
-    "id": "24325-001",
-    "title": "Mathe ist überall – Online-Seminar",
-    "date": "2026-12-31",
-    "place": "Online-Seminar - nur im Internet",
-    "fee": "Intern: 160.00 Extern: 190.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=4761"
-  },
-  {
-    "id": "24325-002",
-    "title": "Blended-Learning: Prävention (sexualisierter Gewalt) im Kita-Praktikum",
-    "date": "2026-12-31",
-    "place": "Blended Learning - Online und in Präsenz",
-    "fee": "Intern: 40.00 Extern: 50.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=4773"
-  },
-  {
-    "id": "26325-001",
-    "title": "Blended Learning: Bis hier hin und nicht weiter – Grenzen setzen im Arbeitsalltag",
-    "date": "2026-12-31",
-    "place": "Blended Learning - Online und in Präsenz",
-    "fee": "Intern: 60.00 Extern: 80.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=4876"
-  },
-  {
     "id": "24026-043",
     "title": "Gott spielt immer mit",
     "date": "2026-12-31",
@@ -936,24 +630,6 @@
     "url": "https://www.caritas-campus.de/detail.php?nr=5642"
   },
   {
-    "id": "23725-001",
-    "title": "Online-Seminar: Als Praxisanleitung fit bleiben mit den Themen Resilienz, Biografiearbeit",
-    "date": "2026-12-31",
-    "place": "Online-Seminar - nur im Internet",
-    "fee": "Intern: 430.00 Extern: 460.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=5663"
-  },
-  {
-    "id": "23725-002",
-    "title": "Online-Seminar: Basiswissen psychische Erkrankungen (Modul 2)",
-    "date": "2026-12-31",
-    "place": "Online-Seminar - nur im Internet",
-    "fee": "Intern: 100.00 Extern: 120.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=5814"
-  },
-  {
     "id": "24926-020",
     "title": "kitaplus – Erklärvideo und Sprechstunden",
     "date": "2026-12-31",
@@ -961,24 +637,6 @@
     "fee": "Intern: 0.00 Extern: 0.00",
     "status": "Angebot buchbar",
     "url": "https://www.caritas-campus.de/detail.php?nr=5847"
-  },
-  {
-    "id": "24326-001",
-    "title": "Forschen im Alltag – Kita wird zum Experimentierfeld (Online-Seminar)",
-    "date": "2026-12-31",
-    "place": "Online-Seminar - nur im Internet",
-    "fee": "Intern: 160.00 Extern: 190.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=6161"
-  },
-  {
-    "id": "26726-001",
-    "title": "Basisschulung zum KDG",
-    "date": "2026-12-31",
-    "place": "Online-Seminar - nur im Internet",
-    "fee": "Intern: 40.00 Extern: 60.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=6186"
   },
   {
     "id": "34027-006",
@@ -1369,7 +1027,7 @@
   },
   {
     "id": "31127-003",
-    "title": "Kick für Kopf und Körper Alltagstauglicher Sport für Senior*innen",
+    "title": "Kick für Kopf und Körper: Alltagstauglicher Sport für Senior*innen",
     "date": "2027-02-10",
     "place": "Web-Seminar mit Zoom",
     "fee": "Intern: 45.00 Extern: 0.00",
@@ -2269,7 +1927,7 @@
   },
   {
     "id": "31127-004",
-    "title": "Kinästhetik in der Tagespflege. Bewegung fördern statt Bewegungen übernehmen",
+    "title": "Kinästhetik in der Tagespflege: Bewegung fördern statt Bewegungen übernehmen",
     "date": "2027-03-10",
     "place": "Web-Seminar mit Zoom",
     "fee": "Intern: 45.00 Extern: 0.00",
@@ -4896,24 +4554,6 @@
     "url": "https://www.caritas-campus.de/detail.php?nr=6678"
   },
   {
-    "id": "24827-022",
-    "title": "Kinder vor (sexualisierter) Gewalt schützen – Basis Plus",
-    "date": "2027-07-30",
-    "place": "Web-Seminar mit Zoom",
-    "fee": "Intern: 80.00 Extern: 95.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=6261"
-  },
-  {
-    "id": "31127-009",
-    "title": "Bewegung, die begeistert – Spielerische Aktivierung mit Herz, Humor und Wirkung",
-    "date": "2027-08-11",
-    "place": "Web-Seminar mit Zoom",
-    "fee": "Intern: 45.00 Extern: 0.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=6883"
-  },
-  {
     "id": "24827-023",
     "title": "Kinder vor (sexualisierter) Gewalt schützen – Basis Plus",
     "date": "2027-08-23",
@@ -6640,6 +6280,339 @@
     "fee": "Intern: 310.00 Extern: 370.00",
     "status": "Angebot buchbar",
     "url": "https://www.caritas-campus.de/detail.php?nr=6802"
+  },
+  {
+    "id": "23722-024",
+    "title": "Online-Seminar: Als Leitung effektiv arbeiten in digitalen Zeiten",
+    "date": "2027-12-31",
+    "place": "Online-Seminar - nur im Internet",
+    "fee": "Intern: 250.00 Extern: 280.00",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=1541"
+  },
+  {
+    "id": "23722-026",
+    "title": "Online-Seminar: Agile Haltung und agile Methoden verstehen und ausprobieren",
+    "date": "2027-12-31",
+    "place": "Online-Seminar - nur im Internet",
+    "fee": "Intern: 90.00 Extern: 110.00",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=1558"
+  },
+  {
+    "id": "23722-031",
+    "title": "Online-Seminar: Als Praxisanleitung auch tiefgreifenden, langanhaltenden Konflikten gewachsen sein (6 bis 8 Stunden)",
+    "date": "2027-12-31",
+    "place": "Online-Seminar - nur im Internet",
+    "fee": "Intern: 230.00 Extern: 250.00",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=1565"
+  },
+  {
+    "id": "23722-032",
+    "title": "Online-Seminar: Als Praxisanleitung Lern- und Praxisaufgaben souverän erstellen und sicher begleiten (6 bis 8 Stunden)",
+    "date": "2027-12-31",
+    "place": "Online-Seminar - nur im Internet",
+    "fee": "Intern: 230.00 Extern: 250.00",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=1566"
+  },
+  {
+    "id": "23722-033",
+    "title": "Online-Seminar: Als Praxisanleitung den Ausbildungsnachweis im Blick haben (6 bis 8 Stunden)",
+    "date": "2027-12-31",
+    "place": "Online-Seminar - nur im Internet",
+    "fee": "Intern: 230.00 Extern: 250.00",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=1567"
+  },
+  {
+    "id": "23722-054",
+    "title": "Online-Seminar: Als Praxisanleitung fit bleiben mit den Themen Konfliktbearbeitung, Praxisaufgaben erstellen, Ausbildungsnachweis",
+    "date": "2027-12-31",
+    "place": "Online-Seminar - nur im Internet",
+    "fee": "Intern: 430.00 Extern: 460.00",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=1800"
+  },
+  {
+    "id": "23722-055",
+    "title": "Online-Seminar: Basiswissen Diabetes",
+    "date": "2027-12-31",
+    "place": "Online-Seminar - nur im Internet",
+    "fee": "Intern: 250.00 Extern: 280.00",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=1843"
+  },
+  {
+    "id": "23722-057",
+    "title": "Online-Seminar: TaiJi-QiGong lernen",
+    "date": "2027-12-31",
+    "place": "Online-Seminar - nur im Internet",
+    "fee": "Intern: 250.00 Extern: 280.00",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=1845"
+  },
+  {
+    "id": "23722-058",
+    "title": "Online-Seminar: Gesund führen",
+    "date": "2027-12-31",
+    "place": "Online-Seminar - nur im Internet",
+    "fee": "Intern: 160.00 Extern: 205.00",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=1846"
+  },
+  {
+    "id": "23722-059",
+    "title": "Online-Seminar: Als Praxisanleitung fit bleiben mit den Themen Generalistik, richtig anleiten",
+    "date": "2027-12-31",
+    "place": "Online-Seminar - nur im Internet",
+    "fee": "Intern: 430.00 Extern: 460.00",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=1847"
+  },
+  {
+    "id": "23722-062",
+    "title": "Online-Seminar: Demenz – Als Betreuungskraft dementiell veränderte Personen begleiten",
+    "date": "2027-12-31",
+    "place": "Online-Seminar - nur im Internet",
+    "fee": "Intern: 150.00 Extern: 170.00",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=2740"
+  },
+  {
+    "id": "23722-063",
+    "title": "Online-Seminar: Als Betreuungskraft Resilienz einüben",
+    "date": "2027-12-31",
+    "place": "Online-Seminar - nur im Internet",
+    "fee": "Intern: 150.00 Extern: 170.00",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=2741"
+  },
+  {
+    "id": "23722-064",
+    "title": "Online-Seminar: Würdevolle Begleitung Sterbender als Betreuungskraft",
+    "date": "2027-12-31",
+    "place": "Online-Seminar - nur im Internet",
+    "fee": "Intern: 150.00 Extern: 170.00",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=2742"
+  },
+  {
+    "id": "23722-065",
+    "title": "Online-Seminar: Als Betreuungskraft Rolle, Aufgaben und Beziehungsgestaltung im Team reflektieren",
+    "date": "2027-12-31",
+    "place": "Online-Seminar - nur im Internet",
+    "fee": "Intern: 150.00 Extern: 170.00",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=2743"
+  },
+  {
+    "id": "23722-066",
+    "title": "Online-Seminar: Als Betreuungskraft gewaltfrei kommunizieren",
+    "date": "2027-12-31",
+    "place": "Online-Seminar - nur im Internet",
+    "fee": "Intern: 150.00 Extern: 170.00",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=2744"
+  },
+  {
+    "id": "23722-067",
+    "title": "Online-Seminar: Onkologisch erkrankte Menschen gut begleiten als Betreuungskraft",
+    "date": "2027-12-31",
+    "place": "Online-Seminar - nur im Internet",
+    "fee": "Intern: 150.00 Extern: 170.00",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=2745"
+  },
+  {
+    "id": "23722-068",
+    "title": "Online-Seminar: Umgang mit Biografien und Identitäten als Betreuungskraft",
+    "date": "2027-12-31",
+    "place": "Online-Seminar - nur im Internet",
+    "fee": "Intern: 150.00 Extern: 170.00",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=2746"
+  },
+  {
+    "id": "23722-069",
+    "title": "Online-Seminar: Wie mich Glaube und Spiritualität als Betreuungskraft stärken",
+    "date": "2027-12-31",
+    "place": "Online-Seminar - nur im Internet",
+    "fee": "Intern: 150.00 Extern: 170.00",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=2747"
+  },
+  {
+    "id": "23722-070",
+    "title": "Online-Seminar: Als Betreuungskraft mit Biografien, Krankheit und Sterben umgehen",
+    "date": "2027-12-31",
+    "place": "Online-Seminar - nur im Internet",
+    "fee": "Intern: 380.00 Extern: 410.00",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=2748"
+  },
+  {
+    "id": "23722-071",
+    "title": "Online-Seminar: Als Betreuungskraft Ich-Stärke und Konfliktarbeit verbessern",
+    "date": "2027-12-31",
+    "place": "Online-Seminar - nur im Internet",
+    "fee": "Intern: 380.00 Extern: 410.00",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=2749"
+  },
+  {
+    "id": "23722-073",
+    "title": "Online-Seminar: Als Praxisanleitung gelassen und resilient bleiben (6 bis 8 Stunden)",
+    "date": "2027-12-31",
+    "place": "Online-Seminar - nur im Internet",
+    "fee": "Intern: 230.00 Extern: 250.00",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=2843"
+  },
+  {
+    "id": "23722-074",
+    "title": "Online-Seminar: Als Praxisanleitung mit Biografiearbeit beschäftigen (6 bis 8 Stunden)",
+    "date": "2027-12-31",
+    "place": "Online-Seminar - nur im Internet",
+    "fee": "Intern: 230.00 Extern: 250.00",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=2844"
+  },
+  {
+    "id": "24322-036",
+    "title": "Das Kirchenjahr in der Kita – Online-Seminar",
+    "date": "2027-12-31",
+    "place": "Online-Seminar - nur im Internet",
+    "fee": "Intern: 100.00 Extern: 135.00",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=2847"
+  },
+  {
+    "id": "23722-076",
+    "title": "Online-Seminar: Als Praxisanleitung gewaltfrei kommunizieren (6 bis 8 Stunden)",
+    "date": "2027-12-31",
+    "place": "Online-Seminar - nur im Internet",
+    "fee": "Intern: 230.00 Extern: 250.00",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=2938"
+  },
+  {
+    "id": "23723-002",
+    "title": "Online-Seminar: Verantwortungsvoller Umgang mit Glücksspielgästen in gastronomischen Einrichtungen mit Geldspielgeräten",
+    "date": "2027-12-31",
+    "place": "Online-Seminar - nur im Internet",
+    "fee": "Intern: 65.45 Extern: 65.45",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=3612"
+  },
+  {
+    "id": "26324-005",
+    "title": "Blended Learning: Prävention (sexualisierter) Gewalt in der Kinder-, Jugend- und Familienhilfe – BASIS PLUS",
+    "date": "2027-12-31",
+    "place": "",
+    "fee": "Intern: 40.00 Extern: 60.00",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=4630"
+  },
+  {
+    "id": "26324-008",
+    "title": "Blended Learning: Prävention (sexualisierter) Gewalt in der Alten-, Behinderten- und Gesundheitshilfe – BASIS PLUS",
+    "date": "2027-12-31",
+    "place": "Blended Learning - Online und in Präsenz",
+    "fee": "Intern: 40.00 Extern: 60.00",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=4633"
+  },
+  {
+    "id": "26324-009",
+    "title": "Blended Learning: Prävention (sexualisierter) Gewalt in der Alten-, Behinderten- und Gesundheitshilfe – INTENSIV",
+    "date": "2027-12-31",
+    "place": "Blended Learning - Online und in Präsenz",
+    "fee": "Intern: 50.00 Extern: 70.00",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=4634"
+  },
+  {
+    "id": "26324-010",
+    "title": "Blended Learning: Prävention (sexualisierter) Gewalt in der Alten-, Behinderten- und Gesundheitshilfe – INTENSIV FÜR LEITUNG",
+    "date": "2027-12-31",
+    "place": "Blended Learning - Online und in Präsenz",
+    "fee": "Intern: 80.00 Extern: 100.00",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=4635"
+  },
+  {
+    "id": "26324-012",
+    "title": "Blended Learning: Prävention (sexualisierter) Gewalt in der Kinder-, Jugend- und Familienhilfe – INTENSIV FÜR LEITUNG",
+    "date": "2027-12-31",
+    "place": "Blended Learning - Online und in Präsenz",
+    "fee": "Intern: 80.00 Extern: 100.00",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=4675"
+  },
+  {
+    "id": "24325-001",
+    "title": "Mathe ist überall – Online-Seminar",
+    "date": "2027-12-31",
+    "place": "Online-Seminar - nur im Internet",
+    "fee": "Intern: 160.00 Extern: 190.00",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=4761"
+  },
+  {
+    "id": "24325-002",
+    "title": "Blended-Learning: Prävention (sexualisierter Gewalt) im Kita-Praktikum",
+    "date": "2027-12-31",
+    "place": "Blended Learning - Online und in Präsenz",
+    "fee": "Intern: 40.00 Extern: 50.00",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=4773"
+  },
+  {
+    "id": "26325-001",
+    "title": "Blended Learning: Bis hier hin und nicht weiter – Grenzen setzen im Arbeitsalltag",
+    "date": "2027-12-31",
+    "place": "Blended Learning - Online und in Präsenz",
+    "fee": "Intern: 60.00 Extern: 80.00",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=4876"
+  },
+  {
+    "id": "23725-001",
+    "title": "Online-Seminar: Als Praxisanleitung fit bleiben mit den Themen Resilienz, Biografiearbeit",
+    "date": "2027-12-31",
+    "place": "Online-Seminar - nur im Internet",
+    "fee": "Intern: 430.00 Extern: 460.00",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=5663"
+  },
+  {
+    "id": "23725-002",
+    "title": "Online-Seminar: Basiswissen psychische Erkrankungen (Modul 2)",
+    "date": "2027-12-31",
+    "place": "Online-Seminar - nur im Internet",
+    "fee": "Intern: 100.00 Extern: 120.00",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=5814"
+  },
+  {
+    "id": "24326-001",
+    "title": "Forschen im Alltag – Kita wird zum Experimentierfeld (Online-Seminar)",
+    "date": "2027-12-31",
+    "place": "Online-Seminar - nur im Internet",
+    "fee": "Intern: 160.00 Extern: 190.00",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=6161"
+  },
+  {
+    "id": "26726-001",
+    "title": "Basisschulung zum KDG",
+    "date": "2027-12-31",
+    "place": "Online-Seminar - nur im Internet",
+    "fee": "Intern: 40.00 Extern: 60.00",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=6186"
   },
   {
     "id": "21828-001",

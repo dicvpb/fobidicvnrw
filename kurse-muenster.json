@@ -41,7 +41,7 @@
     "date": "04. Dez. 2026, 08:45 - 12:00 Uhr",
     "place": "Caritasverband für die Diözese Münster Kardinal-von-Galen-Ring 45 48149 Münster",
     "fee": "95,00 € (inkl. Verpflegung) für Mitglieder des DiCV im Bistum Münster",
-    "status": "Wenige Plätze",
+    "status": "Plätze verfügbar",
     "id": "V000000872"
   },
   {
@@ -68,7 +68,7 @@
     "date": "30. Nov. 2026 - 04. Dez. 2026",
     "place": "Haus Ansgar Wangerooge Damenpfad 20 26486 Wangerooge",
     "fee": "pro Teilnehmer*in\n535,00 € (inkl. Unterkunft/Verpflegung) für Mitgliedseinrichtungen des DiCV im Bistum Münster\n585,00 € (inkl. Unterkunft/Verpflegung) für Partner im Bistum Münster\n640,00 € (inkl. Unterkunft/Verpflegung) für alle Anderen\n\nDie An- und Abreise ist nicht im Betrag inbegriffen.",
-    "status": "Anmeldung deaktiviert",
+    "status": "Wenige Plätze",
     "id": "V000000958"
   },
   {
@@ -448,15 +448,6 @@
     "fee": "390,00 € (inkl. Verpflegung) für Mitglieder des DiCV im Bistum Münster.\n430,00 € (inkl. Verpflegung) für Partner im Bistum Münster.\n470,00 € (inkl. Verpflegung) für alle Anderen.\n\nEs gelten unsere Allgemeinen Geschäftsbedingungen (AGB). Bitte beachten Sie unsere Storno-Bedingungen.",
     "status": "Plätze verfügbar",
     "id": "V000001414"
-  },
-  {
-    "url": "https://fortbildung.caritas-muenster.de/entgeltkalkulation-und-entgeltverhandlung-in-den-ambulanten-hilfen-zur-erziehung/v000001415",
-    "title": "Entgeltkalkulation und Entgeltverhandlung in den ambulanten Hilfen zur Erziehung",
-    "date": "30. Nov. 2026, 09:30 - 13:00 Uhr",
-    "place": "Caritasverband für die Diözese Münster Kardinal-von-Galen-Ring 45 48149 Münster",
-    "fee": "125,00 € (inkl. Verpflegung) für Mitglieder des DiCV im Bistum Münster.\n140,00 € (inkl. Verpflegung) für Partner im Bistum Münster.\n150,00 € (inkl. Verpflegung) für alle Anderen.\n\nEs gelten unsere Allgemeinen Geschäftsbedingungen (AGB). Bitte beachten Sie unsere Storno-Bedingungen.",
-    "status": "Anmeldung deaktiviert",
-    "id": "V000001415"
   },
   {
     "url": "https://fortbildung.caritas-muenster.de/dokumentation-im-egh-dreisatz/v000001412",
@@ -932,7 +923,7 @@
     "date": "04. Dez. 2026, 09:00 - 12:00 Uhr",
     "place": "Caritasverband für die Diözese Münster Kardinal-von-Galen-Ring 45 48149 Münster",
     "fee": "65,00 € (inkl. Verpflegung) für Mitglieder des DiCV im Bistum Münster.\n75,00 € (inkl. Verpflegung) für Partner im Bistum Münster.\n80,00 € (inkl. Verpflegung) für Externe.",
-    "status": "Plätze verfügbar",
+    "status": "Anmeldung deaktiviert",
     "id": "V000001453"
   },
   {

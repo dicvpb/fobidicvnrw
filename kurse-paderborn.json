@@ -33,7 +33,7 @@
     "date": "Do., 10.12.2026, 09:00 Uhr - 12:30 Uhr",
     "place": "Onlineangebot",
     "fee": "0,00 €",
-    "status": "Es sind noch 15 Plätze frei"
+    "status": "Es sind noch 11 Plätze frei"
   },
   {
     "id": "T80VIER12A",
@@ -42,7 +42,7 @@
     "date": "Do., 10.12.2026, 09:00 Uhr - 13:00 Uhr",
     "place": "Onlineangebot",
     "fee": "20,00 €",
-    "status": "Es sind noch 43 Plätze frei"
+    "status": "Es sind noch 39 Plätze frei"
   },
   {
     "id": "T80F2AV056",
@@ -99,15 +99,6 @@
     "status": "Es sind noch 17 Plätze frei"
   },
   {
-    "id": "U8031BE021",
-    "title": "Anleitung von Praktikant*innen in 3 Modulen",
-    "url": "https://www.helfenmitprofil.de/programm/tageseinrichtungen-fuer-kinder/kw/bereich/kursdetails/kurs/U8031BE021/kursname/Anleitung%20von%20Praktikantinnen%20in%203%20Modulen/kategorie-id/10",
-    "date": "Do., 28.01.2027, 09:00 Uhr - Fr. 29.01.2027 17:00 Uhr",
-    "place": "Kath. Akademie Schwerte und Online",
-    "fee": "340,00 €",
-    "status": "Es sind noch 17 Plätze frei"
-  },
-  {
     "id": "U80POK_02D",
     "title": "Grundlagen: Moderationen wirksam gestalten",
     "url": "https://www.helfenmitprofil.de/programm/personalentwicklung-kommunikation/kw/bereich/kursdetails/kurs/U80POK_02D/kursname/Grundlagen%20Moderationen%20wirksam%20gestalten/kategorie-id/7",
@@ -123,7 +114,7 @@
     "date": "Mi., 03.02.2027, 09:00 Uhr - Mi. 17.11.2027 17:00 Uhr",
     "place": "Paderborn, Schwerte, Bestwig",
     "fee": "2000,00 €",
-    "status": "Es sind noch 9 Plätze frei"
+    "status": "Es sind noch 8 Plätze frei"
   },
   {
     "id": "U80POK_02C",
@@ -213,12 +204,12 @@
     "date": "Do., 25.02.2027, 09:00 Uhr - 16:00 Uhr",
     "place": "Liborianum, Paderborn",
     "fee": "140,00 €",
-    "status": "Es sind noch 65 Plätze frei"
+    "status": "Es sind noch 64 Plätze frei"
   },
   {
     "id": "U8031BE003",
-    "title": "Vertiefungstag ICF",
-    "url": "https://www.helfenmitprofil.de/programm/tageseinrichtungen-fuer-kinder/kw/bereich/kursdetails/kurs/U8031BE003/kursname/Vertiefungstag%20ICF/kategorie-id/10",
+    "title": "Anwendungstag ICF",
+    "url": "https://www.helfenmitprofil.de/programm/tageseinrichtungen-fuer-kinder/kw/bereich/kursdetails/kurs/U8031BE003/kursname/Anwendungstag%20ICF/kategorie-id/10",
     "date": "Fr., 26.02.2027, 09:00 Uhr - 16:30 Uhr",
     "place": "Liborianum, Paderborn",
     "fee": "120,00 €",
@@ -384,7 +375,7 @@
     "date": "Mi., 12.05.2027, 11:00 Uhr - Sa. 15.05.2027 13:00 Uhr",
     "place": "Katholische Akademie, Schwerte",
     "fee": "695,00 €",
-    "status": "Es sind noch 9 Plätze frei"
+    "status": "Es sind noch 8 Plätze frei"
   },
   {
     "id": "U80POK_05A",
@@ -528,6 +519,6 @@
     "date": "Di., 16.11.2027, 18:00 Uhr - Sa. 20.11.2027 10:00 Uhr",
     "place": "Gästehaus Germania, Wangerooge",
     "fee": "670,00 €",
-    "status": "Es sind noch 19 Plätze frei"
+    "status": "Es sind noch 17 Plätze frei"
   }
 ]
