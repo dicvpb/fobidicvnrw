@@ -90,15 +90,6 @@
     "id": "V000001079"
   },
   {
-    "url": "https://fortbildung.caritas-muenster.de/das-autistische-kind-ich/v000000998",
-    "title": "Das autistische Kind & ich",
-    "date": "30. Nov. 2026, 09:00 Uhr - 01. Dez. 2026, 16:30 Uhr",
-    "place": "Caritasverband für die Diözese Münster Kardinal-von-Galen-Ring 45 48149 Münster",
-    "fee": "390,00 € (inkl. Verpflegung) für Mitglieder des DiCV im Bistum Münster.\n430,00 € (inkl. Verpflegung) für Partner im Bistum Münster.\n470,00 € (inkl. Verpflegung) für alle Anderen.\n\nEs gelten unsere Allgemeinen Geschäftsbedingungen (AGB). Bitte beachten Sie unsere Storno-Bedingungen.",
-    "status": "Anmeldung deaktiviert",
-    "id": "V000000998"
-  },
-  {
     "url": "https://fortbildung.caritas-muenster.de/re-zertifizierungszirkel-2027-28-3-module/v000001195",
     "title": "Re-Zertifizierungszirkel 2027/28 (3 Module)",
     "date": "26. Nov. 2026, 09:30 Uhr - 01. Juni 2027, 16:30 Uhr",
@@ -117,21 +108,12 @@
     "id": "V000001249"
   },
   {
-    "url": "https://fortbildung.caritas-muenster.de/paedagogik-der-kindheit-2026-2027/v000001232",
-    "title": "Pädagogik der Kindheit 2026/2027",
-    "date": "20. Jan. 2027, 09:00 Uhr - 10. Nov. 2027, 17:00 Uhr",
-    "place": "",
-    "fee": "2.850,00 € (inkl. Verpflegung) für Mitglieder des DiCV im Bistum Münster.\n3.100,00 € (inkl. Verpflegung) für Partner im Bistum Münster.\n3.400,00 € (inkl. Verpflegung) für alle Anderen.\n\nEs gelten unsere Allgemeinen Geschäftsbedingungen (AGB). Bitte beachten Sie unsere Storno-Bedingungen.\n\nDie Qualifizierungsreihe wird ohne Übernachtungen angeboten. Bei Bedarf empfehlen wir eine frühzeitige Buchung in den Tagungshäusern. Die Buchung erfolgt in eigener Organisation (Selbstzahlerleistung).",
-    "status": "Plätze verfügbar",
-    "id": "V000001232"
-  },
-  {
     "url": "https://fortbildung.caritas-muenster.de/praeventive-rehabilitative-pflege-vom-konzept-zum-alltag/v000001298",
     "title": "Präventive & rehabilitative Pflege - Vom Konzept zum Alltag",
     "date": "01. Okt. 2026 - 09. Juni 2027",
     "place": "St. Barbara-Haus Dinslaken Hünxer Straße 380 46537 Dinslaken",
     "fee": "1.250,00 € (inkl. Verpflegung) für Mitglieder der DiCVen NRW\n1.350,00 € (inkl. Verpflegung) für Partner im Bistum Münster\n1.450,00 € (inkl. Verpflegung) für alle Anderen",
-    "status": "Plätze verfügbar",
+    "status": "Ausgebucht (Warteliste)",
     "id": "V000001298"
   },
   {
@@ -644,7 +626,7 @@
     "date": "24. Feb. 2027, 09:00 - 17:00 Uhr",
     "place": "Schönstatt-Au Borken Kapellenstraße 60 46325 Borken",
     "fee": "Kostenfrei, inkl. Verpflegung",
-    "status": "Wenige Plätze",
+    "status": "Ausgebucht (Warteliste)",
     "id": "V000001341"
   },
   {
@@ -947,7 +929,7 @@
   {
     "url": "https://fortbildung.caritas-muenster.de/bildungsort-mahlzeit/v000001484",
     "title": "Bildungsort Mahlzeit",
-    "date": "22. Feb. 2027, 09:00 - 15:00 Uhr",
+    "date": "22. Feb. 2027, 09:00 - 15:30 Uhr",
     "place": "Interaktives Web-Seminar - Online",
     "fee": "115,00 € für Mitglieder des DiCV im Bistum Münster.\n127,00 € für Partner im Bistum Münster.\n135,00 € für Externe.\n\nEs gelten unsere Allgemeinen Geschäftsbedingungen (AGB). Bitte beachten Sie unsere Storno-Bedingungen.",
     "status": "Plätze verfügbar",
@@ -1204,5 +1186,14 @@
     "fee": "65,00 € (inkl. Verpflegung) für Mitglieder des DiCV im Bistum Münster.\n75,00 € (inkl. Verpflegung) für Partner im Bistum Münster.\n80,00 € (inkl. Verpflegung) für Externe.",
     "status": "Plätze verfügbar",
     "id": "V000001498"
+  },
+  {
+    "url": "https://fortbildung.caritas-muenster.de/qualifizierung-zum-zur-medcoach-medikationsfachkraft-in-der-pflege/v000001139",
+    "title": "Qualifizierung zum/zur MedCoach - Medikamentenbeauftragte*r in der Pflege",
+    "date": "06. Okt. 2027, 09:00 Uhr - 27. Jan. 2028, 16:30 Uhr",
+    "place": "Caritasverband für die Diözese Münster Kardinal-von-Galen-Ring 45 48149 Münster",
+    "fee": "1.920,00 € (inkl. Verpflegung) für Mitglieder des DiCV Essen + DiCV Münster\n2.350,00 € (inkl. Verpflegung) für alle Anderen",
+    "status": "Plätze verfügbar",
+    "id": "V000001139"
   }
 ]
