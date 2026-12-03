@@ -72,21 +72,21 @@
     "status": "offen"
   },
   {
-    "id": "V000001318",
-    "title": "Beratung zur gesundheitlichen Versorgungsplanung für die letzte Lebensphase.",
-    "url": "https://www.caritas-essen.de/berufe/fort-weiterbildungsboerse/beratung-zur-gesundheitlichen-versorgungsplanung-fuer-die-letzte-lebensphase.-6ae9e545-102a-413e-818",
-    "date": "28.01.2027 - 04.11.2027",
-    "place": "Caritasverband für das Bistum Essen e.V. Am Porscheplatz 1 45127 Essen",
-    "fee": "2615,00 EUR bzw. 2175,00 EUR für Mitarbeiter*innen in Einrichtungen und Diensten des DiCV Essen und des DiCV Münster.",
-    "status": "offen"
-  },
-  {
     "id": "08.007.27",
     "title": "Beratung zur gesundheitlichen Versorgungsplanung für die letzte Lebensphase.",
     "url": "https://www.caritas-essen.de/berufe/fort-weiterbildungsboerse/beratung-zur-gesundheitlichen-versorgungsplanung-fuer-die-letzte-lebensphase.-6a005f28-ddce-4544-9d1",
     "date": "09.11.2027",
     "place": "Caritasverband für das Bistum Essen e.V. Am Porscheplatz 1 45127 Essen",
     "fee": "230,00 € bzw. 210,00 € für Mitarbeiter:innen in Einrichtungen und Diensten der Caritas.",
+    "status": "offen"
+  },
+  {
+    "id": "V000001318",
+    "title": "Beratung zur gesundheitlichen Versorgungsplanung für die letzte Lebensphase.",
+    "url": "https://www.caritas-essen.de/berufe/fort-weiterbildungsboerse/beratung-zur-gesundheitlichen-versorgungsplanung-fuer-die-letzte-lebensphase.-6ae9e545-102a-413e-818",
+    "date": "28.01.2027 - 04.11.2027",
+    "place": "Caritasverband für das Bistum Essen e.V. Am Porscheplatz 1 45127 Essen",
+    "fee": "2615,00 EUR bzw. 2175,00 EUR für Mitarbeiter*innen in Einrichtungen und Diensten des DiCV Essen und des DiCV Münster.",
     "status": "offen"
   },
   {
@@ -438,15 +438,6 @@
     "date": "04.10.2027",
     "place": "Web-Seminar",
     "fee": "95,00 € bzw. 85,00 € für Mitarbeiter:innen in Einrichtungen und Diensten der Caritas.",
-    "status": "offen"
-  },
-  {
-    "id": "01.002.27",
-    "title": "Qualifizierung \"Behandlungspflege für Pflegehilfskräfte (LG 1 und LG 2)\"",
-    "url": "https://www.caritas-essen.de/berufe/fort-weiterbildungsboerse/qualifizierung-behandlungspflege-fuer-pflegehilfskraefte-lg-1-und-lg-2-2647e438-c2ed-4730-b7fe-b4240",
-    "date": "03.06.2027 - 02.12.2027",
-    "place": "Caritasverband für das Bistum Essen e.V. Am Porscheplatz 1 45127 Essen",
-    "fee": "1600,- EUR.",
     "status": "offen"
   },
   {

@@ -42,7 +42,7 @@
     "date": "Do., 10.12.2026, 09:00 Uhr - 13:00 Uhr",
     "place": "Onlineangebot",
     "fee": "20,00 €",
-    "status": "Es sind noch 21 Plätze frei"
+    "status": "Es sind noch 16 Plätze frei"
   },
   {
     "id": "T80F2AV056",
@@ -141,7 +141,7 @@
     "date": "Fr., 12.02.2027, 17:00 Uhr - So. 14.02.2027 14:00 Uhr",
     "place": "Haus am Eulenspiegel, Rüthen",
     "fee": "75,00 €",
-    "status": "Es sind noch 18 Plätze frei"
+    "status": "Es sind noch 11 Plätze frei"
   },
   {
     "id": "U80F2AV057",
@@ -168,7 +168,7 @@
     "date": "Do., 18.02.2027, 09:00 Uhr - 17:00 Uhr",
     "place": "Haus Maria Immaculata, Paderborn",
     "fee": "230,00 €",
-    "status": "Es sind noch 3 Plätze frei"
+    "status": "Es sind noch 2 Plätze frei"
   },
   {
     "id": "U8031BE009",
@@ -177,7 +177,7 @@
     "date": "Mo., 22.02.2027, 09:00 Uhr - 16:30 Uhr",
     "place": "Onlineangebot",
     "fee": "80,00 €",
-    "status": "Es sind noch 16 Plätze frei"
+    "status": "Es sind noch 15 Plätze frei"
   },
   {
     "id": "U8031BE140",
@@ -528,6 +528,6 @@
     "date": "Di., 16.11.2027, 18:00 Uhr - Sa. 20.11.2027 10:00 Uhr",
     "place": "Gästehaus Germania, Wangerooge",
     "fee": "670,00 €",
-    "status": "Es sind noch 13 Plätze frei"
+    "status": "Es sind noch 12 Plätze frei"
   }
 ]

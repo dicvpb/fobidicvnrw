@@ -104,7 +104,7 @@
     "date": "05. Nov. 2026, 09:30 Uhr - 03. Dez. 2026, 16:30 Uhr",
     "place": "",
     "fee": "625,00 € (inkl. Verpflegung) für Mitgliedseinrichtungen des DiCV Münster\n688 € (inkl. Verpflegung) für Partner im Bistum Münster\n720,00 € (inkl. Verpflegung) für Nicht-Mitglieder (alle Anderen)",
-    "status": "Plätze verfügbar",
+    "status": "Anmeldung deaktiviert",
     "id": "V000001249"
   },
   {
@@ -617,7 +617,7 @@
     "date": "10. März 2027, 09:00 Uhr - 11. März 2027, 17:00 Uhr",
     "place": "Schönstatt-Au Borken Kapellenstraße 60 46325 Borken",
     "fee": "Kostenfrei, inkl. Verpflegung",
-    "status": "Ausgebucht (Warteliste)",
+    "status": "Wenige Plätze",
     "id": "V000001335"
   },
   {
@@ -995,7 +995,7 @@
     "date": "03. Dez. 2026, 10:00 - 11:30 Uhr",
     "place": "Interaktives Web-Seminar - Online",
     "fee": "65,00 € für Mitglieder des DiCV im Bistum Münster.\n75,00 € für Partner des DiCV im Bistum Münster.\n78,00 € für Externe.",
-    "status": "Wenige Plätze",
+    "status": "Anmeldung deaktiviert",
     "id": "V000001491"
   },
   {
