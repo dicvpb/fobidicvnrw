@@ -1,32 +1,5 @@
 [
   {
-    "id": "48026-016",
-    "title": "GEAS in der Beratungspraxis NRW",
-    "date": "2026-12-03",
-    "place": "CaritasCampus Georgstr. 7 50676 Köln",
-    "fee": "Intern: 45.00 Extern: 55.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=5141"
-  },
-  {
-    "id": "24626-016",
-    "title": "Struwwelpeter und Zappelphilipp",
-    "date": "2026-12-03",
-    "place": "Jugendherberge Düsseldorf Düsseldorfer Str. 1 40545 Düsseldorf",
-    "fee": "Intern: 310.00 Extern: 360.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=5382"
-  },
-  {
-    "id": "26626-033",
-    "title": "Die Arbeitsvertragsrichtlinien des Deutschen Caritasverbandes (AVR) | Thema: Vergütung und Entgelt",
-    "date": "2026-12-03",
-    "place": "Web-Seminar mit Zoom",
-    "fee": "Intern: 95.00 Extern: 95.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=6816"
-  },
-  {
     "id": "24826-052",
     "title": "Kinder vor (sexualisierter) Gewalt schützen – Basis Plus",
     "date": "2026-12-04",
@@ -124,15 +97,6 @@
     "fee": "Intern: 160.00 Extern: 190.00",
     "status": "Angebot buchbar",
     "url": "https://www.caritas-campus.de/detail.php?nr=6891"
-  },
-  {
-    "id": "23826-056",
-    "title": "Der Mensch bleibt entscheidend",
-    "date": "2026-12-09",
-    "place": "Web-Seminar mit Zoom",
-    "fee": "Intern: 75.00 Extern: 90.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=6895"
   },
   {
     "id": "24626-012",
@@ -878,7 +842,7 @@
     "date": "2027-02-19",
     "place": "Web-Seminar mit Zoom",
     "fee": "Intern: 100.00 Extern: 120.00",
-    "status": "Angebot buchbar",
+    "status": "Warteliste",
     "url": "https://www.caritas-campus.de/detail.php?nr=6199"
   },
   {
@@ -1240,6 +1204,15 @@
     "fee": "Intern: 40.00 Extern: 65.00",
     "status": "Angebot buchbar",
     "url": "https://www.caritas-campus.de/detail.php?nr=6566"
+  },
+  {
+    "id": "13227-007",
+    "title": "Praxistag von Koch zu Koch: Alltagstaugliche Alternativen ausprobieren",
+    "date": "2027-03-02",
+    "place": "ASG-Bildungsforum Gerresheimer Str. 90 40233 Düsseldorf",
+    "fee": "Intern: 80.00 Extern: 95.00",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=6958"
   },
   {
     "id": "23827-011",
@@ -1663,6 +1636,15 @@
     "fee": "Intern: 70.00 Extern: 84.00",
     "status": "Angebot buchbar",
     "url": "https://www.caritas-campus.de/detail.php?nr=6829"
+  },
+  {
+    "id": "23127-029",
+    "title": "Das war schon immer so",
+    "date": "2027-03-15",
+    "place": "Web-Seminar mit Zoom",
+    "fee": "Intern: 80.00 Extern: 95.00",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=6959"
   },
   {
     "id": "31227-003",
@@ -2176,6 +2158,15 @@
     "fee": "Intern: 110.00 Extern: 140.00",
     "status": "Angebot buchbar",
     "url": "https://www.caritas-campus.de/detail.php?nr=6682"
+  },
+  {
+    "id": "01527-003",
+    "title": "Fachtag: Identität wird zur Aufgabe",
+    "date": "2027-04-09",
+    "place": "Maternushaus Kardinal-Frings-Str. 1 - 3 50668 Köln",
+    "fee": "Intern: 100.00 Extern: 120.00",
+    "status": "Warteliste",
+    "url": "https://www.caritas-campus.de/detail.php?nr=6963"
   },
   {
     "id": "31227-004",
@@ -3240,6 +3231,15 @@
     "url": "https://www.caritas-campus.de/detail.php?nr=6380"
   },
   {
+    "id": "23127-030",
+    "title": "Krieg, Schweigen, Erinnerung",
+    "date": "2027-05-20",
+    "place": "Web-Seminar mit Zoom",
+    "fee": "Intern: 80.00 Extern: 95.00",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=6960"
+  },
+  {
     "id": "24827-011",
     "title": "Kinder vor (sexualisierter) Gewalt schützen – Basis Plus",
     "date": "2027-05-21",
@@ -3625,6 +3625,15 @@
     "fee": "Intern: 150.00 Extern: 180.00",
     "status": "Angebot buchbar",
     "url": "https://www.caritas-campus.de/detail.php?nr=6769"
+  },
+  {
+    "id": "31227-005",
+    "title": "Umgang mit Todeswunsch",
+    "date": "2027-06-14",
+    "place": "CaritasCampus Georgstr. 7 50676 Köln",
+    "fee": "Intern: 340.00 Extern: 410.00",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=6961"
   },
   {
     "id": "48027-007",
@@ -5110,6 +5119,15 @@
     "fee": "Intern: 80.00 Extern: 20.00",
     "status": "Angebot buchbar",
     "url": "https://www.caritas-campus.de/detail.php?nr=6847"
+  },
+  {
+    "id": "31227-006",
+    "title": "Umgang mit Todeswunsch",
+    "date": "2027-10-18",
+    "place": "CaritasCampus Georgstr. 7 50676 Köln",
+    "fee": "Intern: 340.00 Extern: 410.00",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=6962"
   },
   {
     "id": "23927-010",
