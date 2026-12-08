@@ -1,41 +1,5 @@
 [
   {
-    "id": "24026-037",
-    "title": "Ein heller Stern ist aufgegangen – ein Weg im Sternenlicht",
-    "date": "2026-12-07",
-    "place": "Kardinal-Schulte-Haus Overather Straße 51-53 51429 Bergisch Gladbach",
-    "fee": "Intern: 105.00 Extern: 130.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=5356"
-  },
-  {
-    "id": "24726-121",
-    "title": "Abschalten: Digitale Selbstfürsorge für Erziehende",
-    "date": "2026-12-07",
-    "place": "Katholisch-Soziales Institut Bergstraße 26 53721 Siegburg",
-    "fee": "Intern: 399.00 Extern: 399.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=5638"
-  },
-  {
-    "id": "26826-021",
-    "title": "Web-Seminar: Scrollen in die Radikalisierung?",
-    "date": "2026-12-07",
-    "place": "Web-Seminar mit Zoom",
-    "fee": "Intern: 0.00 Extern: 0.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=6820"
-  },
-  {
-    "id": "26826-022",
-    "title": "Zweitägiger Workshop: Haltung zeigen (Köln)",
-    "date": "2026-12-07",
-    "place": "CaritasCampus Georgstr. 7 50676 Köln",
-    "fee": "Intern: 40.00 Extern: 40.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=6841"
-  },
-  {
     "id": "34026-005",
     "title": "Die Persönlichkeitsstörung Borderline",
     "date": "2026-12-08",
@@ -311,7 +275,7 @@
     "date": "2027-01-21",
     "place": "MedienCampus Nikolaus-Groß-Haus Lilienthalstr. 11 51103 Köln (Kalk)",
     "fee": "Intern: 1000.00 Extern: 1200.00",
-    "status": "Angebot buchbar",
+    "status": "Warteliste",
     "url": "https://www.caritas-campus.de/detail.php?nr=6454"
   },
   {
@@ -355,7 +319,7 @@
     "title": "Supervision für FIM-Leitungen (Fachdienste für Integration und Migration)",
     "date": "2027-01-22",
     "place": "CaritasCampus Georgstr. 7 50676 Köln",
-    "fee": "Intern: 380.00 Extern: 0.00",
+    "fee": "Intern: 465.00 Extern: 0.00",
     "status": "Angebot buchbar",
     "url": "https://www.caritas-campus.de/detail.php?nr=6875"
   },
@@ -562,7 +526,7 @@
     "title": "Supervision für Mitarbeitende in der Flüchtlings- und Migrationsarbeit",
     "date": "2027-02-03",
     "place": "CaritasCampus Georgstr. 7 50676 Köln",
-    "fee": "Intern: 270.00 Extern: 0.00",
+    "fee": "Intern: 275.00 Extern: 0.00",
     "status": "Angebot buchbar",
     "url": "https://www.caritas-campus.de/detail.php?nr=6859"
   },
@@ -682,15 +646,6 @@
     "fee": "Intern: 75.00 Extern: 90.00",
     "status": "Angebot buchbar",
     "url": "https://www.caritas-campus.de/detail.php?nr=6897"
-  },
-  {
-    "id": "24027-022",
-    "title": "Gott schläft im Stein, träumt in Pflanze und Tier und erwacht im Menschen",
-    "date": "2027-02-16",
-    "place": "Jugendbildungsstätte Haus Altenberg e.V. Ludwig-Wolker-Str. 12 51519 Odenthal-Altenberg",
-    "fee": "Intern: 105.00 Extern: 130.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=6324"
   },
   {
     "id": "48027-012",
@@ -4105,7 +4060,7 @@
   },
   {
     "id": "31127-008",
-    "title": "Gesunde Führung: Impuls",
+    "title": "Führen mit Balance – zwischen Selbstfürsorge und Teamverantwortung",
     "date": "2027-07-14",
     "place": "Web-Seminar mit Zoom",
     "fee": "Intern: 45.00 Extern: 0.00",
@@ -4633,6 +4588,33 @@
     "fee": "Intern: 70.00 Extern: 85.00",
     "status": "Angebot buchbar",
     "url": "https://www.caritas-campus.de/detail.php?nr=6101"
+  },
+  {
+    "id": "23327-010",
+    "title": "Worte wirken – überzeugend sprechen, souverän auftreten",
+    "date": "2027-09-30",
+    "place": "CaritasCampus Georgstr. 7 50676 Köln",
+    "fee": "Intern: 160.00 Extern: 190.00",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=6152"
+  },
+  {
+    "id": "23127-025",
+    "title": "Halbtägige Präventionsschulung (Minderjährige sowie schutz- oder hilfebedürftige Erwachsene)",
+    "date": "2027-09-30",
+    "place": "CaritasCampus Georgstr. 7 50676 Köln",
+    "fee": "Intern: 90.00 Extern: 110.00",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=6210"
+  },
+  {
+    "id": "34027-004",
+    "title": "Parafunktionales Verhalten verstehen und Handlungsstrategien entwerfen",
+    "date": "2027-09-30",
+    "place": "CaritasCampus Georgstr. 7 50676 Köln",
+    "fee": "Intern: 150.00 Extern: 180.00",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=6281"
   },
   {
     "id": "24227-008",
