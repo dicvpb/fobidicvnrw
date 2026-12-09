@@ -108,6 +108,15 @@
     "status": "offen"
   },
   {
+    "id": "08.000.27",
+    "title": "Das Update zum Strukturmodell: Nutzen Sie SIS® & Co. noch effizient?",
+    "url": "https://www.caritas-essen.de/berufe/fort-weiterbildungsboerse/das-update-zum-strukturmodell-nutzen-sie-sis-co.-noch-effizient-cdebb09a-9696-41ac-97d3-6d6f9d218a81",
+    "date": "28.04.2027",
+    "place": "Caritasverband für das Bistum Essen e.V. Am Porscheplatz 1 45127 Essen",
+    "fee": "210,00 € bzw. 190,00 € für Mitarbeiter:innen in Einrichtungen und Diensten der Caritas.",
+    "status": "offen"
+  },
+  {
     "id": "06.005.27",
     "title": "Deeskalation und Handlungssicherheit im Krankenhaus.",
     "url": "https://www.caritas-essen.de/berufe/fort-weiterbildungsboerse/deeskalation-und-handlungssicherheit-im-krankenhaus.-cbf234a7-5e29-4698-ad0c-cc9570c52bbc",
@@ -132,6 +141,15 @@
     "date": "21.04.2027",
     "place": "Caritasverband für das Bistum Essen e.V. Am Porscheplatz 1 45127 Essen",
     "fee": "210,00 € bzw. 190,00 € für Mitarbeiter:innen in Einrichtungen und Diensten der Caritas.",
+    "status": "offen"
+  },
+  {
+    "id": "08.000.27",
+    "title": "Der Basiskurs zum Strukturmodell zur Entbürokratisierung der Pflegedokumentation.",
+    "url": "https://www.caritas-essen.de/berufe/fort-weiterbildungsboerse/der-basiskurs-zum-strukturmodell-zur-entbuerokratisierung-der-pflegedokumentation.-c217805a-b7e3-42e",
+    "date": "23.11.2027 - 30.11.2027",
+    "place": "Caritasverband für das Bistum Essen e.V. Am Porscheplatz 1 45127 Essen",
+    "fee": "440,00 € bzw. 390,00 € für Mitarbeiter:innen in Einrichtungen und Diensten der Caritas.",
     "status": "offen"
   },
   {
@@ -243,15 +261,6 @@
     "status": "offen"
   },
   {
-    "id": "01.007.27",
-    "title": "Kompetenzprofil Inklusion - Modul 1: Inklusive Grundlagen kennen.",
-    "url": "https://www.caritas-essen.de/berufe/fort-weiterbildungsboerse/kompetenzprofil-inklusion-modul-1-inklusive-grundlagen-kennen.-8395c58f-d7aa-4861-97c8-ae245cd2038c",
-    "date": "12.04.2027 - 13.04.2027",
-    "place": "Caritasverband für das Bistum Essen e.V. Am Porscheplatz 1 45127 Essen",
-    "fee": "280,00 € bzw. 240,00 € für Mitarbeiter:innen in Einrichtungen und Diensten der Caritas.",
-    "status": "offen"
-  },
-  {
     "id": "01.011.27",
     "title": "Kompetenzprofil Inklusion - Modul 1: Inklusive Grundlagen kennen.",
     "url": "https://www.caritas-essen.de/berufe/fort-weiterbildungsboerse/kompetenzprofil-inklusion-modul-1-inklusive-grundlagen-kennen.-ff711e79-b671-4527-8e32-4b905ae24a1e",
@@ -261,12 +270,12 @@
     "status": "offen"
   },
   {
-    "id": "01.008.27",
-    "title": "Kompetenzprofil Inklusion - Modul 2: Teilhabe- und Förderplan und inklusive Haltung.",
-    "url": "https://www.caritas-essen.de/berufe/fort-weiterbildungsboerse/kompetenzprofil-inklusion-modul-2-teilhabe-und-foerderplan-und-inklusive-haltung.-7e4287fd-304e-4a1e",
-    "date": "24.05.2027 - 26.05.2027",
+    "id": "01.007.27",
+    "title": "Kompetenzprofil Inklusion - Modul 1: Inklusive Grundlagen kennen.",
+    "url": "https://www.caritas-essen.de/berufe/fort-weiterbildungsboerse/kompetenzprofil-inklusion-modul-1-inklusive-grundlagen-kennen.-8395c58f-d7aa-4861-97c8-ae245cd2038c",
+    "date": "12.04.2027 - 13.04.2027",
     "place": "Caritasverband für das Bistum Essen e.V. Am Porscheplatz 1 45127 Essen",
-    "fee": "420,00 € bzw. 360,00 € für Mitarbeiter:innen in Einrichtungen und Diensten der Caritas.",
+    "fee": "280,00 € bzw. 240,00 € für Mitarbeiter:innen in Einrichtungen und Diensten der Caritas.",
     "status": "offen"
   },
   {
@@ -274,6 +283,15 @@
     "title": "Kompetenzprofil Inklusion - Modul 2: Teilhabe- und Förderplan und inklusive Haltung.",
     "url": "https://www.caritas-essen.de/berufe/fort-weiterbildungsboerse/kompetenzprofil-inklusion-modul-2-teilhabe-und-foerderplan-und-inklusive-haltung.-b950b903-1d75-45aa",
     "date": "17.11.2027 - 29.11.2027",
+    "place": "Caritasverband für das Bistum Essen e.V. Am Porscheplatz 1 45127 Essen",
+    "fee": "420,00 € bzw. 360,00 € für Mitarbeiter:innen in Einrichtungen und Diensten der Caritas.",
+    "status": "offen"
+  },
+  {
+    "id": "01.008.27",
+    "title": "Kompetenzprofil Inklusion - Modul 2: Teilhabe- und Förderplan und inklusive Haltung.",
+    "url": "https://www.caritas-essen.de/berufe/fort-weiterbildungsboerse/kompetenzprofil-inklusion-modul-2-teilhabe-und-foerderplan-und-inklusive-haltung.-7e4287fd-304e-4a1e",
+    "date": "24.05.2027 - 26.05.2027",
     "place": "Caritasverband für das Bistum Essen e.V. Am Porscheplatz 1 45127 Essen",
     "fee": "420,00 € bzw. 360,00 € für Mitarbeiter:innen in Einrichtungen und Diensten der Caritas.",
     "status": "offen"
@@ -348,6 +366,24 @@
     "date": "14.01.2027",
     "place": "Web-Seminar",
     "fee": "95,00 € bzw. 85,00 € für Mitarbeiter:innen in Einrichtungen und Diensten der Caritas.",
+    "status": "offen"
+  },
+  {
+    "id": "30.237",
+    "title": "Nah dran trotz Distanz: Soziale Arbeit in urbanen und ländlichen Räumen.",
+    "url": "https://www.caritas-essen.de/berufe/fort-weiterbildungsboerse/nah-dran-trotz-distanz-soziale-arbeit-in-urbanen-und-laendlichen-raeumen.-f8bc4ab1-51bd-439b-8a6b-3c",
+    "date": "03.06.2027 - 04.06.2027",
+    "place": "Katholisch-Soziales Institut Bergstraße27 53721 Siegburg",
+    "fee": "Teilnahme mit Übernachtung inkl. Mahlzeiten: 195,00 €. Teilnahme beide Tage ohne ÜB inkl. Mahlzeiten: 165,00 €. Tagesticket inkl. Mahlzeiten: 115,00 €.",
+    "status": "offen"
+  },
+  {
+    "id": "09.000.27",
+    "title": "Neurodivergenzen im pädagogischen Alltag – wie eine neurokompetente Begleitung gelingt.",
+    "url": "https://www.caritas-essen.de/berufe/fort-weiterbildungsboerse/neurodivergenzen-im-paedagogischen-alltag--wie-eine-neurokompetente-begleitung-gelingt.-0c1168af-0e6",
+    "date": "02.12.2027",
+    "place": "Caritasverband für das Bistum Essen e.V. Am Porscheplatz 1 45127 Essen",
+    "fee": "140,00 € bzw. 120,00 € für Mitarbeiterinnen in Einrichtungen und Diensten der Caritas.",
     "status": "offen"
   },
   {
