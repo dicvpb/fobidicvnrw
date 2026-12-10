@@ -1,23 +1,5 @@
 [
   {
-    "id": "23326-017",
-    "title": "Hast Du kurz Zeit?",
-    "date": "2026-12-09",
-    "place": "Web-Seminar mit Zoom",
-    "fee": "Intern: 140.00 Extern: 175.00",
-    "status": "Warteliste",
-    "url": "https://www.caritas-campus.de/detail.php?nr=5398"
-  },
-  {
-    "id": "23926-035",
-    "title": "Web-Seminar: Machst du jetzt einen auf Chef_in, oder wie?",
-    "date": "2026-12-09",
-    "place": "Web-Seminar mit Zoom",
-    "fee": "Intern: 160.00 Extern: 190.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=6891"
-  },
-  {
     "id": "24626-012",
     "title": "Ist das denn noch normal?",
     "date": "2026-12-10",
@@ -189,15 +171,6 @@
     "url": "https://www.caritas-campus.de/detail.php?nr=6404"
   },
   {
-    "id": "24727-083",
-    "title": "Vom ersten Wort zum ganzen Satz",
-    "date": "2027-01-18",
-    "place": "Pfarrheim der Kath. Kirchengemeinde St. Johann Baptist Refrath Kirchplatz 20a 51427 Bergisch Gladbach",
-    "fee": "Intern: 75.00 Extern: 100.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=6497"
-  },
-  {
     "id": "24927-017",
     "title": "kitaplus – Eltern App",
     "date": "2027-01-18",
@@ -347,7 +320,7 @@
     "date": "2027-01-27",
     "place": "Jugendherberge Köln-Riehl An der Schanz 14 50735 Köln",
     "fee": "Intern: 1370.00 Extern: 1720.00",
-    "status": "Angebot buchbar",
+    "status": "Warteliste",
     "url": "https://www.caritas-campus.de/detail.php?nr=6296"
   },
   {
@@ -3519,6 +3492,15 @@
     "url": "https://www.caritas-campus.de/detail.php?nr=6881"
   },
   {
+    "id": "17027-001",
+    "title": "Forderungsmanagement",
+    "date": "2027-06-09",
+    "place": "CaritasCampus Georgstr. 7 50676 Köln",
+    "fee": "Intern: 170.00 Extern: 0.00",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=6951"
+  },
+  {
     "id": "24627-019",
     "title": "Ist das denn noch normal?",
     "date": "2027-06-10",
@@ -4543,6 +4525,15 @@
     "fee": "Intern: 170.00 Extern: 200.00",
     "status": "Angebot buchbar",
     "url": "https://www.caritas-campus.de/detail.php?nr=6457"
+  },
+  {
+    "id": "17027-002",
+    "title": "Einführung in die MAVO für Dienstgeber",
+    "date": "2027-09-29",
+    "place": "CaritasCampus Georgstr. 7 50676 Köln",
+    "fee": "Intern: 170.00 Extern: 0.00",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=6952"
   },
   {
     "id": "23127-004",
