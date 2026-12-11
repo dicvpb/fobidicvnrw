@@ -140,7 +140,7 @@
     "date": "10. Mai 2027, 09:00 - 17:00 Uhr",
     "place": "Kolping-Bildungsstätte Coesfeld GmbH Coesfeld Gerlever Weg 1 48653 Coesfeld",
     "fee": "Kostenfrei, inkl. Verpflegung",
-    "status": "Wenige Plätze",
+    "status": "Ausgebucht (Warteliste)",
     "id": "V000001350"
   },
   {
@@ -851,7 +851,7 @@
     "date": "08. März 2027 - 12. März 2027",
     "place": "Haus Ansgar Wangerooge Damenpfad 20 26486 Wangerooge",
     "fee": "pro Teilnehmer*in\n535,00 € (inkl. Unterkunft/Verpflegung) für Mitgliedseinrichtungen des DiCV im Bistum Münster\n585,00 € (inkl. Unterkunft/Verpflegung) für Partner im Bistum Münster\n640,00 € (inkl. Unterkunft/Verpflegung) für alle Anderen\n\nDie An- und Abreise ist nicht im Betrag inbegriffen.",
-    "status": "Plätze verfügbar",
+    "status": "Wenige Plätze",
     "id": "V000001126"
   },
   {
@@ -1003,7 +1003,7 @@
     "title": "Themenfrühstück | Kinder mit herausforderndem Verhalten in der KiTa",
     "date": "08. Okt. 2027, 09:00 - 12:00 Uhr",
     "place": "Caritasverband für die Diözese Münster Kardinal-von-Galen-Ring 45 48149 Münster",
-    "fee": "65,00 € (inkl. Verpflegung) für Mitglieder des DiCV im Bistum Münster.\n75,00 € (inkl. Verpflegung) für Partner im Bistum Münster.\n80,00 € (inkl. Verpflegung) für Externe.",
+    "fee": "95,00 € (inkl. Verpflegung) für Mitglieder des DiCV im Bistum Münster\n105,00 € (inkl. Verpflegung) für Partner im Bistum Münster\n110,00 € (inkl. Verpflegung) für alle Anderen",
     "status": "Plätze verfügbar",
     "id": "V000001463"
   },
@@ -1057,16 +1057,16 @@
     "title": "Generationenübergreifende Teamarbeit: Fluch oder Segen? | Themenfrühstück",
     "date": "12. März 2027, 09:00 - 12:00 Uhr",
     "place": "Caritasverband für die Diözese Münster Kardinal-von-Galen-Ring 45 48149 Münster",
-    "fee": "65,00 € für Mitglieder des DiCV im Bistum Münster.\n75,00 € für Partner im Bistum Münster.\n80,00 € für Externe.\n\nEs gelten unsere Allgemeinen Geschäftsbedingungen (AGB). Bitte beachten Sie unsere Storno-Bedingungen.",
+    "fee": "95,00 € (inkl. Verpflegung) für Mitglieder des DiCV im Bistum Münster\n105,00 € (inkl. Verpflegung) für Partner im Bistum Münster\n110,00 € (inkl. Verpflegung) für alle Anderen",
     "status": "Plätze verfügbar",
     "id": "V000001433"
   },
   {
     "url": "https://fortbildung.caritas-muenster.de/haltung-bewahren-zwischen-budget-und-bauchgefuehl/v000001547",
-    "title": "Haltung bewahren zwischen Budget und Bauchgefühl",
+    "title": "Themenfrühstück | Haltung bewahren zwischen Budget und Bauchgefühl",
     "date": "15. Jan. 2027, 09:00 - 12:00 Uhr",
     "place": "Caritasverband für die Diözese Münster Kardinal-von-Galen-Ring 45 48149 Münster",
-    "fee": "65,00 € (inkl. Verpflegung) für Mitglieder des DiCV im Bistum Münster.\n75,00 € (inkl. Verpflegung) für Partner im Bistum Münster.\n80,00 € (inkl. Verpflegung) für Externe.",
+    "fee": "95,00 € (inkl. Verpflegung) für Mitglieder des DiCV im Bistum Münster\n105,00 € (inkl. Verpflegung) für Partner im Bistum Münster\n110,00 € (inkl. Verpflegung) für alle Anderen",
     "status": "Plätze verfügbar",
     "id": "V000001547"
   },
@@ -1117,10 +1117,10 @@
   },
   {
     "url": "https://fortbildung.caritas-muenster.de/wohlbefinden-von-kindern-aktuelle-erkenntnisse-aus-der-forschung/v000001498",
-    "title": "Wohlbefinden von Kindern: Aktuelle Erkenntnisse aus der Forschung",
+    "title": "Themenfrühstück | Wohlbefinden von Kindern: Aktuelle Erkenntnisse aus der Forschung",
     "date": "03. Dez. 2027, 09:00 - 12:00 Uhr",
     "place": "Caritasverband für die Diözese Münster Kardinal-von-Galen-Ring 45 48149 Münster",
-    "fee": "65,00 € (inkl. Verpflegung) für Mitglieder des DiCV im Bistum Münster.\n75,00 € (inkl. Verpflegung) für Partner im Bistum Münster.\n80,00 € (inkl. Verpflegung) für Externe.",
+    "fee": "95,00 € (inkl. Verpflegung) für Mitglieder des DiCV im Bistum Münster\n105,00 € (inkl. Verpflegung) für Partner im Bistum Münster\n110,00 € (inkl. Verpflegung) für alle Anderen",
     "status": "Plätze verfügbar",
     "id": "V000001498"
   },

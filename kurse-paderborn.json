@@ -9,15 +9,6 @@
     "status": "Anmeldung überIN VIA AkademieGiersmauer 35, 33098 PaderbornFrau Natalie BergenTel. 052521 2908-38E-Mail: info@invia-akademie.de"
   },
   {
-    "id": "T80INVIA13",
-    "title": "Personalführung – Mitarbeiter motivieren und Unternehmensziele erreichen",
-    "url": "https://www.helfenmitprofil.de/programm/personalwirtschaft/kw/bereich/kursdetails/kurs/T80INVIA13/kursname/Personalfuehrung%20Mitarbeiter%20motivieren%20und%20Unternehmensziele%20erreichen/kategorie-id/9",
-    "date": "Do., 10.12.2026, 09:30 Uhr - Sa. 12.12.2026 13:00 Uhr",
-    "place": "IN VIA Akademie, Paderborn",
-    "fee": "590,00 €",
-    "status": "Anmeldung überIN VIA AkademieGiersmauer 35, 33098 PaderbornFrau Natalie BergenTel. 05251 2908-38E-Mail: info@invia-akademie.deLink zur Anmeldung im Text"
-  },
-  {
     "id": "U8031BE011",
     "title": "PrävO-Intensivschulung in zwei Abschnitten",
     "url": "https://www.helfenmitprofil.de/programm/tageseinrichtungen-fuer-kinder/kw/bereich/kursdetails/kurs/U8031BE011/kursname/PraevO-Intensivschulung%20in%20zwei%20Abschnitten/kategorie-id/10",
@@ -42,7 +33,7 @@
     "date": "Do., 14.01.2027, 09:00 Uhr - Do. 18.03.2027 16:30 Uhr",
     "place": "Liborianum, Paderborn & Kath. Akademie Schwerte",
     "fee": "480,00 €",
-    "status": "Es sind noch 3 Plätze frei"
+    "status": "Es sind noch 2 Plätze frei"
   },
   {
     "id": "U8031BE006",
@@ -51,7 +42,7 @@
     "date": "Mo., 25.01.2027, 09:00 Uhr - 16:00 Uhr",
     "place": "Onlineangebot",
     "fee": "80,00 €",
-    "status": "Es sind noch 20 Plätze frei"
+    "status": "Es sind noch 16 Plätze frei"
   },
   {
     "id": "U80POK_02D",
@@ -114,7 +105,7 @@
     "date": "Do., 18.02.2027, 09:00 Uhr - 17:00 Uhr",
     "place": "Haus Maria Immaculata, Paderborn",
     "fee": "230,00 €",
-    "status": "Es ist noch 1 Platz frei"
+    "status": "Anmeldung auf Warteliste"
   },
   {
     "id": "U8031BE009",
@@ -123,7 +114,7 @@
     "date": "Mo., 22.02.2027, 09:00 Uhr - 16:30 Uhr",
     "place": "Onlineangebot",
     "fee": "80,00 €",
-    "status": "Es sind noch 15 Plätze frei"
+    "status": "Es sind noch 7 Plätze frei"
   },
   {
     "id": "U8031BE140",
@@ -168,7 +159,7 @@
     "date": "Fr., 26.02.2027, 09:00 Uhr - 16:30 Uhr",
     "place": "Liborianum, Paderborn",
     "fee": "120,00 €",
-    "status": "Es sind noch 17 Plätze frei"
+    "status": "Es sind noch 16 Plätze frei"
   },
   {
     "id": "U8031BE014",
@@ -177,7 +168,7 @@
     "date": "Do., 04.03.2027, 09:00 Uhr - Fr. 05.03.2027 17:00 Uhr",
     "place": "Katholische Akademie, Schwerte",
     "fee": "350,00 €",
-    "status": "Es sind noch 17 Plätze frei"
+    "status": "Es sind noch 15 Plätze frei"
   },
   {
     "id": "U8031BE100",
@@ -348,7 +339,7 @@
     "date": "Di., 25.05.2027, 09:00 Uhr - 16:00 Uhr",
     "place": "Hotel Aspethera, Paderborn",
     "fee": "195,00 €",
-    "status": "Es sind noch 15 Plätze frei"
+    "status": "Es sind noch 14 Plätze frei"
   },
   {
     "id": "U8031BE012",
@@ -411,7 +402,7 @@
     "date": "Di., 22.06.2027, 09:00 Uhr - 16:00 Uhr",
     "place": "Bergkloster, Bestwig",
     "fee": "195,00 €",
-    "status": "Es sind noch 15 Plätze frei"
+    "status": "Es sind noch 14 Plätze frei"
   },
   {
     "id": "U80POK_06D",
@@ -456,7 +447,7 @@
     "date": "Di., 09.11.2027, 09:00 Uhr - Mi. 10.11.2027 17:00 Uhr",
     "place": "Haus Maria Immaculata, Paderborn",
     "fee": "420,00 €",
-    "status": "Es sind noch 14 Plätze frei"
+    "status": "Es sind noch 13 Plätze frei"
   },
   {
     "id": "V80POK_11B",
@@ -474,6 +465,6 @@
     "date": "Di., 16.11.2027, 18:00 Uhr - Sa. 20.11.2027 10:00 Uhr",
     "place": "Gästehaus Germania, Wangerooge",
     "fee": "670,00 €",
-    "status": "Es sind noch 11 Plätze frei"
+    "status": "Es sind noch 9 Plätze frei"
   }
 ]
