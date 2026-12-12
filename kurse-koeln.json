@@ -1,14 +1,5 @@
 [
   {
-    "id": "21826-025",
-    "title": "Grenzen setzen in der Jugendhilfe",
-    "date": "2026-12-11",
-    "place": "CaritasCampus Georgstr. 7 50676 Köln",
-    "fee": "Intern: 130.00 Extern: 155.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=5497"
-  },
-  {
     "id": "31826-015",
     "title": "Bindung und Sucht – Zwei Welten der Begegnung",
     "date": "2026-12-12",
@@ -302,7 +293,7 @@
     "date": "2027-01-27",
     "place": "Jugendherberge Köln-Riehl An der Schanz 14 50735 Köln",
     "fee": "Intern: 1370.00 Extern: 1720.00",
-    "status": "Warteliste",
+    "status": "Angebot buchbar",
     "url": "https://www.caritas-campus.de/detail.php?nr=6296"
   },
   {
