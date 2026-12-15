@@ -1,14 +1,5 @@
 [
   {
-    "id": "26626-034",
-    "title": "Der Zukunft eine Stimme geben: Alles rund um die Interessenvertretung junger Kolleg*innen",
-    "date": "2026-12-14",
-    "place": "Web-Seminar mit Zoom",
-    "fee": "Intern: 270.00 Extern: 270.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=6817"
-  },
-  {
     "id": "23226-009",
     "title": "Dein Weg zur Schlagfertigkeit – Schnelle und witzige Antworten, die sitzen!",
     "date": "2026-12-15",
@@ -108,15 +99,6 @@
     "url": "https://www.caritas-campus.de/detail.php?nr=6254"
   },
   {
-    "id": "24727-114",
-    "title": "Kinder haben Rechte",
-    "date": "2027-01-15",
-    "place": "Web-Seminar mit Zoom",
-    "fee": "Intern: 80.00 Extern: 105.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=6558"
-  },
-  {
     "id": "31827-007",
     "title": "Wenn es knirscht im Miteinander – Konflikte als Chance in der Selbsthilfe",
     "date": "2027-01-16",
@@ -187,15 +169,6 @@
     "fee": "Intern: 1000.00 Extern: 1200.00",
     "status": "Warteliste",
     "url": "https://www.caritas-campus.de/detail.php?nr=6454"
-  },
-  {
-    "id": "24727-119",
-    "title": "Lernen stärken, Entwicklung begleiten, Krisen bewältigen",
-    "date": "2027-01-21",
-    "place": "Forum der Kath. Kirchengemeinde St. Chrysanthus und Daria Breidenhofer Str. 1 42781 Haan",
-    "fee": "Intern: 210.00 Extern: 260.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=6563"
   },
   {
     "id": "24827-013",
@@ -475,15 +448,6 @@
     "fee": "Intern: 90.00 Extern: 120.00",
     "status": "Angebot buchbar",
     "url": "https://www.caritas-campus.de/detail.php?nr=6624"
-  },
-  {
-    "id": "24727-133",
-    "title": "Lernen stärken, Entwicklung begleiten, Krisen bewältigen",
-    "date": "2027-02-11",
-    "place": "Forum der Kath. Kirchengemeinde St. Chrysanthus und Daria Breidenhofer Str. 1 42781 Haan",
-    "fee": "Intern: 210.00 Extern: 260.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=6633"
   },
   {
     "id": "24827-016",
@@ -1087,6 +1051,15 @@
     "fee": "Intern: 175.00 Extern: 205.00",
     "status": "Angebot buchbar",
     "url": "https://www.caritas-campus.de/detail.php?nr=6760"
+  },
+  {
+    "id": "15527-002",
+    "title": "Meinen Rucksack der Resilienz packen - Krisen und Veränderungen flexibel und gesund bewältigen und dies im Ehrenamt fördern",
+    "date": "2027-03-03",
+    "place": "Web-Seminar mit Zoom",
+    "fee": "Intern: 50.00 Extern: 65.00",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=6973"
   },
   {
     "id": "48027-001",
@@ -3099,8 +3072,8 @@
     "id": "23127-030",
     "title": "Krieg, Schweigen, Erinnerung",
     "date": "2027-05-20",
-    "place": "Web-Seminar mit Zoom",
-    "fee": "Intern: 80.00 Extern: 95.00",
+    "place": "CaritasCampus Georgstr. 7 50676 Köln",
+    "fee": "Intern: 125.00 Extern: 150.00",
     "status": "Angebot buchbar",
     "url": "https://www.caritas-campus.de/detail.php?nr=6960"
   },

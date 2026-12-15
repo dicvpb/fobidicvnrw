@@ -95,7 +95,7 @@
     "date": "09. Feb. 2027, 09:00 - 17:00 Uhr",
     "place": "Caritasverband für die Diözese Münster Kardinal-von-Galen-Ring 45 48149 Münster",
     "fee": "Kostenfrei, inkl. Verpflegung",
-    "status": "Wenige Plätze",
+    "status": "Ausgebucht (Warteliste)",
     "id": "V000001342"
   },
   {
@@ -731,7 +731,7 @@
   {
     "url": "https://fortbildung.caritas-muenster.de/sex.bildung-praevention-sex.-gewalt-und-kultur-der-achtsamkeit-in-der-kita-als-leitungsaufgabe/v000001360",
     "title": "Sex.Bildung, Prävention sex. Gewalt und Kultur der Achtsamkeit in der Kita als Leitungsaufgabe",
-    "date": "19. Mai 2027, 09:00 Uhr - 20. Mai 2027, 17:00 Uhr",
+    "date": "24. Mai 2027, 09:00 Uhr - 25. Mai 2027, 17:00 Uhr",
     "place": "Heimvolkshochschule Gottfried-Könzgen Haltern am See Annaberg 40 45721 Haltern am See",
     "fee": "Kostenfrei, inkl. Verpflegung",
     "status": "Wenige Plätze",
@@ -761,7 +761,7 @@
     "date": "10. Feb. 2027, 09:00 - 17:00 Uhr",
     "place": "Hotel Klostergarten Kevelaer Klostergarten 1 47623 Kevelaer",
     "fee": "Kostenfrei, inkl. Verpflegung",
-    "status": "Plätze verfügbar",
+    "status": "Wenige Plätze",
     "id": "V000001357"
   },
   {
@@ -1058,11 +1058,11 @@
     "date": "12. März 2027, 09:00 - 12:00 Uhr",
     "place": "Caritasverband für die Diözese Münster Kardinal-von-Galen-Ring 45 48149 Münster",
     "fee": "95,00 € (inkl. Verpflegung) für Mitglieder des DiCV im Bistum Münster\n105,00 € (inkl. Verpflegung) für Partner im Bistum Münster\n110,00 € (inkl. Verpflegung) für alle Anderen",
-    "status": "Plätze verfügbar",
+    "status": "Wenige Plätze",
     "id": "V000001433"
   },
   {
-    "url": "https://fortbildung.caritas-muenster.de/haltung-bewahren-zwischen-budget-und-bauchgefuehl/v000001547",
+    "url": "https://fortbildung.caritas-muenster.de/themenfruehstueck-haltung-bewahren-zwischen-budget-und-bauchgefuehl/v000001547",
     "title": "Themenfrühstück | Haltung bewahren zwischen Budget und Bauchgefühl",
     "date": "15. Jan. 2027, 09:00 - 12:00 Uhr",
     "place": "Caritasverband für die Diözese Münster Kardinal-von-Galen-Ring 45 48149 Münster",
@@ -1116,7 +1116,7 @@
     "id": "V000001461"
   },
   {
-    "url": "https://fortbildung.caritas-muenster.de/wohlbefinden-von-kindern-aktuelle-erkenntnisse-aus-der-forschung/v000001498",
+    "url": "https://fortbildung.caritas-muenster.de/themenfruehstueck-wohlbefinden-von-kindern-aktuelle-erkenntnisse-aus-der-forschung/v000001498",
     "title": "Themenfrühstück | Wohlbefinden von Kindern: Aktuelle Erkenntnisse aus der Forschung",
     "date": "03. Dez. 2027, 09:00 - 12:00 Uhr",
     "place": "Caritasverband für die Diözese Münster Kardinal-von-Galen-Ring 45 48149 Münster",
@@ -1125,12 +1125,21 @@
     "id": "V000001498"
   },
   {
-    "url": "https://fortbildung.caritas-muenster.de/qualifizierung-zum-zur-medcoach-medikationsfachkraft-in-der-pflege/v000001139",
+    "url": "https://fortbildung.caritas-muenster.de/qualifizierung-zum-zur-medcoach-medikamentenbeauftragte-r-in-der-pflege/v000001139",
     "title": "Qualifizierung zum/zur MedCoach - Medikamentenbeauftragte*r in der Pflege",
     "date": "06. Okt. 2027, 09:00 Uhr - 27. Jan. 2028, 16:30 Uhr",
     "place": "Caritasverband für die Diözese Münster Kardinal-von-Galen-Ring 45 48149 Münster",
     "fee": "1.920,00 € (inkl. Verpflegung) für Mitglieder des DiCV Essen + DiCV Münster\n2.350,00 € (inkl. Verpflegung) für alle Anderen",
     "status": "Plätze verfügbar",
     "id": "V000001139"
+  },
+  {
+    "url": "https://fortbildung.caritas-muenster.de/leitungsqualifizierung-fuer-pflegefachkraefte-2027-2028/v000001501",
+    "title": "Leitungsqualifizierung für Pflegefachkräfte 2027 - 2028",
+    "date": "06. Sept. 2027 - 08. Dez. 2028",
+    "place": "Caritasverband für die Diözese Münster Kardinal-von-Galen-Ring 45 48149 Münster",
+    "fee": "5.630,00 € pro Person (inkl. Verpflegung)",
+    "status": "Anmeldung deaktiviert",
+    "id": "V000001501"
   }
 ]
