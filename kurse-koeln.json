@@ -1,23 +1,5 @@
 [
   {
-    "id": "23226-009",
-    "title": "Dein Weg zur Schlagfertigkeit – Schnelle und witzige Antworten, die sitzen!",
-    "date": "2026-12-15",
-    "place": "CaritasCampus Georgstr. 7 50676 Köln",
-    "fee": "Intern: 195.00 Extern: 215.00",
-    "status": "Warteliste",
-    "url": "https://www.caritas-campus.de/detail.php?nr=5681"
-  },
-  {
-    "id": "26826-023",
-    "title": "Demokratie-Muskeln für den Alltag",
-    "date": "2026-12-15",
-    "place": "CaritasCampus Georgstr. 7 50676 Köln",
-    "fee": "Intern: 20.00 Extern: 20.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=6900"
-  },
-  {
     "id": "15125-004",
     "title": "Digitale Fortbildungs-Snacks zu Themen der Fach- und Führungskräftesicherung",
     "date": "2026-12-30",
@@ -135,15 +117,6 @@
     "url": "https://www.caritas-campus.de/detail.php?nr=6970"
   },
   {
-    "id": "24027-012",
-    "title": "Bunte Feste im Kirchenjahr",
-    "date": "2027-01-19",
-    "place": "CaritasCampus Georgstr. 7 50676 Köln",
-    "fee": "Intern: 105.00 Extern: 130.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=6252"
-  },
-  {
     "id": "48027-025",
     "title": "Die Neuerungen des Verbraucherkreditrechts",
     "date": "2027-01-20",
@@ -223,15 +196,6 @@
     "fee": "Intern: 0.00 Extern: 0.00",
     "status": "Angebot buchbar",
     "url": "https://www.caritas-campus.de/detail.php?nr=6920"
-  },
-  {
-    "id": "21827-010",
-    "title": "Die Arbeit mit hochstrittigen Eltern – Verstehen und Handeln in Kooperation",
-    "date": "2027-01-26",
-    "place": "CaritasCampus Georgstr. 7 50676 Köln",
-    "fee": "Intern: 240.00 Extern: 290.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=6658"
   },
   {
     "id": "24427-034",
@@ -835,15 +799,6 @@
     "fee": "Intern: 105.00 Extern: 130.00",
     "status": "Angebot buchbar",
     "url": "https://www.caritas-campus.de/detail.php?nr=6346"
-  },
-  {
-    "id": "24027-024",
-    "title": "Fürchte dich nicht!",
-    "date": "2027-02-25",
-    "place": "Bonner Verein für Pflege- und Gesundheitsberufe e.V. Fraunhoferstraße 4 53121 Bonn",
-    "fee": "Intern: 75.00 Extern: 100.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=6355"
   },
   {
     "id": "24427-019",
@@ -2496,7 +2451,7 @@
     "id": "24827-037",
     "title": "Kinder vor (sexualisierter) Gewalt schützen – Basis Plus",
     "date": "2027-04-22",
-    "place": "CaritasCampus Georgstr. 7 50676 Köln",
+    "place": "Tagungs- und Gästehaus St. Georg Rolandstr. 61 50677 Köln",
     "fee": "Intern: 120.00 Extern: 145.00",
     "status": "Angebot buchbar",
     "url": "https://www.caritas-campus.de/detail.php?nr=6418"

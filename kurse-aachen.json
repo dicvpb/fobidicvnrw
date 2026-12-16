@@ -198,6 +198,15 @@
     "status": "offen"
   },
   {
+    "id": "27-7.07",
+    "title": "Step by step zum Schutzkonzept",
+    "url": "https://www.caritas-ac.de/fort-und-weiterbildung/fortbildung/step-by-step-zum-schutzkonzept-faad404f-1eed-49a0-aafd-be2a38be2806",
+    "date": "14.04.2027",
+    "place": "Online",
+    "fee": "20,00 Euro",
+    "status": "offen"
+  },
+  {
     "id": "27-8.02",
     "title": "Lebendige Kultur der Achtsamkeit - Modul 2",
     "url": "https://www.caritas-ac.de/fort-und-weiterbildung/fortbildung/lebendige-kultur-der-achtsamkeit-modul-2-6f6b489b-d8bb-4194-b3e1-aa7463580fb6",
@@ -294,6 +303,375 @@
     "date": "01.06.2027",
     "place": "Caritasverband für das Bistum Aachen e.V. Haus der Caritas Kapitelstraße 3 52066 Aachen",
     "fee": "130,00 Euro",
+    "status": "offen"
+  },
+  {
+    "id": "27-4.02",
+    "title": "Traumakompetenz und Selbstfürsorge",
+    "url": "https://www.caritas-ac.de/fort-und-weiterbildung/fortbildung/traumakompetenz-und-selbstfuersorge-f6369e8a-9f1c-4e30-98d2-6350a4461fb4",
+    "date": "03.06.2027 - 04.06.2027",
+    "place": "Akademie des Bistums Aachen Leonhardstr. 18-20 52064 Aachen",
+    "fee": "380,00",
+    "status": "offen"
+  },
+  {
+    "id": "27-9.02",
+    "title": "Freiwilligensurvey: Trends verstehen",
+    "url": "https://www.caritas-ac.de/fort-und-weiterbildung/fortbildung/freiwilligensurvey-trends-verstehen-1c485155-72ce-426c-a327-6fa04dda66e7",
+    "date": "16.06.2027",
+    "place": "Online",
+    "fee": "75,00 Euro",
+    "status": "offen"
+  },
+  {
+    "id": "27-7.10",
+    "title": "Mobbing am Arbeitsplatz erkennen",
+    "url": "https://www.caritas-ac.de/fort-und-weiterbildung/fortbildung/mobbing-am-arbeitsplatz-erkennen-a922dcbc-18b8-4d1b-939e-f551c1bcaa5e",
+    "date": "16.06.2027 - 17.06.2027",
+    "place": "Akademie des Bistums Aachen Leonhardstr. 18-20 52064 Aachen",
+    "fee": "265,00 Euro",
+    "status": "offen"
+  },
+  {
+    "id": "27-6.03",
+    "title": "Schulung Bewohner*innenbeiräte",
+    "url": "https://www.caritas-ac.de/fort-und-weiterbildung/fortbildung/schulung-bewohnerinnenbeiraete-b134e14f-8a69-4d16-b8e6-0964cf77d3e7",
+    "date": "23.06.2027",
+    "place": "Seniorenzentrum Am Haarbach Haarbachtalstraße 14 52080 Aachen",
+    "fee": "75,00 Euro",
+    "status": "offen"
+  },
+  {
+    "id": "27-10.04",
+    "title": "Wandern in Stille",
+    "url": "https://www.caritas-ac.de/fort-und-weiterbildung/fortbildung/wandern-in-stille-977c27d4-e9b6-46dd-9b73-f4bb73769713",
+    "date": "23.06.2027",
+    "place": "Gaby Ahlers Fort- und Weiterbildung",
+    "fee": "20€",
+    "status": "offen"
+  },
+  {
+    "id": "27-5.05",
+    "title": "Demenz bei kognitiver Beeinträchtigung",
+    "url": "https://www.caritas-ac.de/fort-und-weiterbildung/fortbildung/demenz-bei-kognitiver-beeintraechtigung-380712ac-a384-431e-b936-527a30fb421f",
+    "date": "29.06.2027 - 30.06.2027",
+    "place": "Akademie des Bistums Aachen Leonhardstr. 18-20 52064 Aachen",
+    "fee": "280,00 €",
+    "status": "offen"
+  },
+  {
+    "id": "27-7.11",
+    "title": "QM konkret - Qualität wirksam gestalten",
+    "url": "https://www.caritas-ac.de/fort-und-weiterbildung/fortbildung/qm-konkret-qualitaet-wirksam-gestalten-e560fc0a-0dce-4681-b180-4469dc352e85",
+    "date": "05.07.2027 - 23.11.2027",
+    "place": "Online",
+    "fee": "75,00 Euro",
+    "status": "offen"
+  },
+  {
+    "id": "27-8.04",
+    "title": "Lebendige Kultur der Achtsamkeit - Modul 3",
+    "url": "https://www.caritas-ac.de/fort-und-weiterbildung/fortbildung/lebendige-kultur-der-achtsamkeit-modul-3-cfe33123-7523-4f22-b333-c4be64919847",
+    "date": "06.07.2027",
+    "place": "Online",
+    "fee": "75,00 Euro",
+    "status": "offen"
+  },
+  {
+    "id": "27-4.03",
+    "title": "Grundsicherungsgeld - Praxisprobleme",
+    "url": "https://www.caritas-ac.de/fort-und-weiterbildung/fortbildung/grundsicherungsgeld-praxisprobleme-2ddc87ac-7b54-4712-a720-9558ee1ed682",
+    "date": "08.07.2027",
+    "place": "Caritasverband für das Bistum Aachen e.V. Haus der Caritas Kapitelstraße 3 52066 Aachen",
+    "fee": "75,00 Euro",
+    "status": "offen"
+  },
+  {
+    "id": "27-7.20",
+    "title": "Praxisanleitung braucht Begleitung",
+    "url": "https://www.caritas-ac.de/fort-und-weiterbildung/fortbildung/praxisanleitung-braucht-begleitung-1f31f945-8eab-46e7-803f-5745fa672f9f",
+    "date": "08.07.2027 - 15.10.2027",
+    "place": "Caritasverband für das Bistum Aachen e.V. Geschäftsstelle - Haus der Caritas Kapitelstr. 3 52066 Aachen",
+    "fee": "495,00 Euro",
+    "status": "offen"
+  },
+  {
+    "id": "27-8.05",
+    "title": "Traumatisierte Betroffene sicher begleiten",
+    "url": "https://www.caritas-ac.de/fort-und-weiterbildung/fortbildung/traumatisierte-betroffene-sicher-begleiten-cab27c6d-289f-42f5-a8a8-1960a5fcb6d7",
+    "date": "13.07.2027",
+    "place": "Caritasverband für das Bistum Aachen e.V. Geschäftsstelle - Haus der Caritas Kapitelstr. 3 52066 Aachen",
+    "fee": "140,00 Euro",
+    "status": "offen"
+  },
+  {
+    "id": "27-3.04",
+    "title": "Führung und Selbstführung",
+    "url": "https://www.caritas-ac.de/fort-und-weiterbildung/fortbildung/fuehrung-und-selbstfuehrung-a1769009-1bba-48ff-be33-e04a201a1bf0",
+    "date": "07.09.2027 - 08.09.2027",
+    "place": "Akademie des Bistums Aachen Leonhardstr. 18-20 52064 Aachen",
+    "fee": "290,00 Euro",
+    "status": "offen"
+  },
+  {
+    "id": "27-7.12",
+    "title": "Qualitätsmanagement ist toll",
+    "url": "https://www.caritas-ac.de/fort-und-weiterbildung/fortbildung/qualitaetsmanagement-ist-toll-c7340fd9-1349-4e6a-8af0-f09868fd2db4",
+    "date": "10.09.2027 - 01.10.2027",
+    "place": "Online",
+    "fee": "190,00 Euro",
+    "status": "offen"
+  },
+  {
+    "id": "27-7.15",
+    "title": "Leiten mit Kompetenz und Weitblick - Basiskurs",
+    "url": "https://www.caritas-ac.de/fort-und-weiterbildung/fortbildung/leiten-mit-kompetenz-und-weitblick-basiskurs-4ce5a306-ebec-4998-8cf9-adb428963b4b",
+    "date": "10.09.2027 - 01.10.2027",
+    "place": "Online",
+    "fee": "230,00 Euro",
+    "status": "offen"
+  },
+  {
+    "id": "27-7.21",
+    "title": "KI in der Kinder- und Jugendhilfe",
+    "url": "https://www.caritas-ac.de/fort-und-weiterbildung/fortbildung/ki-in-der-kinder-und-jugendhilfe-3ec67f29-dc34-47c3-a4e7-d628479f1360",
+    "date": "14.09.2027",
+    "place": "Online",
+    "fee": "60,00 Euro",
+    "status": "offen"
+  },
+  {
+    "id": "27-2.03",
+    "title": "Wirkungsvolle Chef*inentlastung",
+    "url": "https://www.caritas-ac.de/fort-und-weiterbildung/fortbildung/wirkungsvolle-chefinentlastung-0085021d-26c4-4d13-a14f-34a64a96aff2",
+    "date": "22.09.2027",
+    "place": "Online",
+    "fee": "125,00 Euro",
+    "status": "offen"
+  },
+  {
+    "id": "27-3.05",
+    "title": "Gesprächsführung für Leitungskräfte",
+    "url": "https://www.caritas-ac.de/fort-und-weiterbildung/fortbildung/gespraechsfuehrung-fuer-leitungskraefte-15673dc7-f87d-4a1b-a186-462ad6c6f726",
+    "date": "23.09.2027",
+    "place": "Caritasverband für das Bistum Aachen e.V. Haus der Caritas Kapitelstraße 3 52066 Aachen",
+    "fee": "160,00 Euro",
+    "status": "offen"
+  },
+  {
+    "id": "27.7-22",
+    "title": "Teamentwicklung 2.0",
+    "url": "https://www.caritas-ac.de/fort-und-weiterbildung/fortbildung/teamentwicklung-2.0-e248e3c9-b9a0-4e6e-8e16-120fa3d00b82",
+    "date": "27.09.2027 - 13.03.2028",
+    "place": "in Präsenz und online",
+    "fee": "350,00 Euro",
+    "status": "offen"
+  },
+  {
+    "id": "27-2.04",
+    "title": "Update im Arbeitsrecht",
+    "url": "https://www.caritas-ac.de/fort-und-weiterbildung/fortbildung/update-im-arbeitsrecht-e85097fe-adc0-4bf9-b295-bdfdd933f31b",
+    "date": "30.09.2027",
+    "place": "Caritasverband für das Bistum Aachen e.V. Haus der Caritas Kapitelstraße 3 52066 Aachen",
+    "fee": "145,00 Euro",
+    "status": "offen"
+  },
+  {
+    "id": "27-7.13",
+    "title": "Arbeiten mit der KiWo-Skala",
+    "url": "https://www.caritas-ac.de/fort-und-weiterbildung/fortbildung/arbeiten-mit-der-kiwo-skala-eca3691b-2e53-4542-949f-70505429bae8",
+    "date": "05.10.2027",
+    "place": "Caritasverband für das Bistum Aachen e.V. Haus der Caritas Kapitelstraße 3 52066 Aachen",
+    "fee": "50,00 Euro",
+    "status": "offen"
+  },
+  {
+    "id": "27-5.07",
+    "title": "Wir vertreten uns selbst! - Baustein 5",
+    "url": "https://www.caritas-ac.de/fort-und-weiterbildung/fortbildung/wir-vertreten-uns-selbst-baustein-5-2c38163d-f35e-45e1-96db-e4b9394dac9b",
+    "date": "06.10.2027 - 07.10.2027",
+    "place": "Caritasverband für das Bistum Aachen e.V. Geschäftsstelle - Haus der Caritas Kapitelstr. 3 52066 Aachen",
+    "fee": "Teilnehmerin/Teilnehmer: 170,00 Euro persönliche Assistenzen: 42,50 Euro",
+    "status": "offen"
+  },
+  {
+    "id": "27-7.14",
+    "title": "Systemische Impulse für Kita Leitungen",
+    "url": "https://www.caritas-ac.de/fort-und-weiterbildung/fortbildung/systemische-impulse-fuer-kita-leitungen-692893c7-ebd9-46b7-a2e4-03d657b4dec6",
+    "date": "07.10.2027",
+    "place": "Caritas Familienberatung Aachen Reumontstraße 7a 52064 Aachen",
+    "fee": "160,00 Euro",
+    "status": "offen"
+  },
+  {
+    "id": "27-5.09",
+    "title": "Autismus-Spektrum-Störung verstehen",
+    "url": "https://www.caritas-ac.de/fort-und-weiterbildung/fortbildung/autismus-spektrum-stoerung-verstehen-b565c923-5c5a-4326-9e01-a52d96a37b2e",
+    "date": "11.10.2027",
+    "place": "Caritasverband für das Bistum Aachen e.V. Haus der Caritas Kapitelstraße 3 52066 Aachen",
+    "fee": "135,00 Euro",
+    "status": "offen"
+  },
+  {
+    "id": "27-8.06",
+    "title": "Lebendige Kultur der Achtsamkeit - Modul 4",
+    "url": "https://www.caritas-ac.de/fort-und-weiterbildung/fortbildung/lebendige-kultur-der-achtsamkeit-modul-4-ee372011-df21-405a-9f7d-1bd2d52ffbd0",
+    "date": "11.10.2027",
+    "place": "Akademie des Bistums Aachen Leonhardstr. 18-20 52064 Aachen",
+    "fee": "160,00 Euro",
+    "status": "offen"
+  },
+  {
+    "id": "27-5.08",
+    "title": "Fit für die Eingliederungshilfe",
+    "url": "https://www.caritas-ac.de/fort-und-weiterbildung/fortbildung/fit-fuer-die-eingliederungshilfe-7b525465-e007-4dd2-80d5-d114ce6630b1",
+    "date": "12.10.2027 - 13.10.2027",
+    "place": "Caritasverband für das Bistum Aachen e.V. Geschäftsstelle - Haus der Caritas Kapitelstr. 3 52066 Aachen",
+    "fee": "265,00 Euro",
+    "status": "offen"
+  },
+  {
+    "id": "27-2.05",
+    "title": "Kommunikation und Rhetorik im Office",
+    "url": "https://www.caritas-ac.de/fort-und-weiterbildung/fortbildung/kommunikation-und-rhetorik-im-office-e3098996-35fa-48be-9063-4786d7191a84",
+    "date": "13.10.2027 - 14.10.2027",
+    "place": "Akademie des Bistums Aachen Leonhardstr. 18-20 52064 Aachen",
+    "fee": "245,00 Euro",
+    "status": "offen"
+  },
+  {
+    "id": "27-7.15",
+    "title": "Leiten mit Kompetenz und Weitblick",
+    "url": "https://www.caritas-ac.de/fort-und-weiterbildung/fortbildung/leiten-mit-kompetenz-und-weitblick-a61a4e9c-e5a7-4501-8f72-9405a770c77a",
+    "date": "13.10.2027 - 24.11.2027",
+    "place": "Akademie des Bistums Aachen Leonhardstr. 18-20 52064 Aachen",
+    "fee": "230,00 Euro",
+    "status": "offen"
+  },
+  {
+    "id": "27-7.23",
+    "title": "Zertifikatskurs Gruppenleitung",
+    "url": "https://www.caritas-ac.de/fort-und-weiterbildung/fortbildung/zertifikatskurs-gruppenleitung-1e164921-93dc-4ff7-8ee5-7bf7b68430c4",
+    "date": "13.10.2027 - 22.09.2028",
+    "place": "Tagungsorte entnehmen Sie bitte der Ausschreibung",
+    "fee": "3.650,00 Euro inkl. Verpflegung, Übernachtung und Abschlussveranstaltung",
+    "status": "offen"
+  },
+  {
+    "id": "27-1.05",
+    "title": "Systemische Beratung kompakt",
+    "url": "https://www.caritas-ac.de/fort-und-weiterbildung/fortbildung/systemische-beratung-kompakt-bc539692-c90d-4189-ba11-6c9ae348a4f9",
+    "date": "19.10.2027 - 15.12.2027",
+    "place": "Akademie des Bistums Aachen Leonhardstr. 18-20 52064 Aachen",
+    "fee": "595,00 Euro",
+    "status": "offen"
+  },
+  {
+    "id": "27-9.04",
+    "title": "Unternehmen gewinnen",
+    "url": "https://www.caritas-ac.de/fort-und-weiterbildung/fortbildung/unternehmen-gewinnen-3e211e9b-75b7-4458-b5b1-4ae8d019c09a",
+    "date": "19.10.2027",
+    "place": "Caritasverband für das Bistum Aachen e.V. Geschäftsstelle - Haus der Caritas Kapitelstr. 3 52066 Aachen",
+    "fee": "45,00 Euro",
+    "status": "offen"
+  },
+  {
+    "id": "27-2.06",
+    "title": "Digitales Büromanagement",
+    "url": "https://www.caritas-ac.de/fort-und-weiterbildung/fortbildung/digitales-bueromanagement-60e2b382-2372-4084-98cf-b754c5e872f8",
+    "date": "08.11.2027",
+    "place": "Online",
+    "fee": "100,00 Euro",
+    "status": "offen"
+  },
+  {
+    "id": "27-2.07",
+    "title": "Protokollführung",
+    "url": "https://www.caritas-ac.de/fort-und-weiterbildung/fortbildung/protokollfuehrung-631aa600-6ee9-4a8e-b7c0-b5c9e0e505d7",
+    "date": "10.11.2027",
+    "place": "Online",
+    "fee": "125,00 Euro",
+    "status": "offen"
+  },
+  {
+    "id": "27-7.16",
+    "title": "Melde- und Dokumentationspflichten",
+    "url": "https://www.caritas-ac.de/fort-und-weiterbildung/fortbildung/melde-und-dokumentationspflichten-cede631d-e3ba-4118-9e9a-1aac3b41adab",
+    "date": "12.11.2027",
+    "place": "Online",
+    "fee": "20,00 Euro",
+    "status": "offen"
+  },
+  {
+    "id": "27-4.04",
+    "title": "Kultursensible Beratung in der Praxis",
+    "url": "https://www.caritas-ac.de/fort-und-weiterbildung/fortbildung/kultursensible-beratung-in-der-praxis-812568ef-099b-4f20-960f-4e71f88c8abc",
+    "date": "15.11.2027",
+    "place": "Caritasverband für das Bistum Aachen e.V. Haus der Caritas Kapitelstraße 3 52066 Aachen",
+    "fee": "90,00 Euro",
+    "status": "offen"
+  },
+  {
+    "id": "27-8.07",
+    "title": "Betroffenensensible Kommunikation",
+    "url": "https://www.caritas-ac.de/fort-und-weiterbildung/fortbildung/betroffenensensible-kommunikation-a181c508-5f3f-43f1-85e6-e090a0826312",
+    "date": "16.11.2027",
+    "place": "Caritasverband für das Bistum Aachen e.V. Haus der Caritas Kapitelstraße 3 52066 Aachen",
+    "fee": "120,00 Euro",
+    "status": "offen"
+  },
+  {
+    "id": "27-5.10",
+    "title": "Psychiatrie kompakt",
+    "url": "https://www.caritas-ac.de/fort-und-weiterbildung/fortbildung/psychiatrie-kompakt-db797c11-0929-432b-95b3-c4f7642b378f",
+    "date": "17.11.2027",
+    "place": "Caritasverband für das Bistum Aachen e.V. Haus der Caritas Kapitelstraße 3 52066 Aachen",
+    "fee": "140,00 Euro",
+    "status": "offen"
+  },
+  {
+    "id": "27-2.08",
+    "title": "MAVO-Novelle: Workshop für Dienstgeber",
+    "url": "https://www.caritas-ac.de/fort-und-weiterbildung/fortbildung/mavo-novelle-workshop-fuer-dienstgeber-87d24d36-dcec-41f8-8e14-5e594916be6d",
+    "date": "18.11.2027",
+    "place": "Caritasverband für das Bistum Aachen e.V. Geschäftsstelle - Haus der Caritas Kapitelstr. 3 52066 Aachen",
+    "fee": "145,00 Euro",
+    "status": "offen"
+  },
+  {
+    "id": "27-10.05",
+    "title": "Lieder vom Leben",
+    "url": "https://www.caritas-ac.de/fort-und-weiterbildung/fortbildung/lieder-vom-leben-664c3d49-bae1-4c21-b3c9-715d99f7dd96",
+    "date": "18.11.2027",
+    "place": "Akademie des Bistums Aachen Leonhardstr. 18-20 52064 Aachen",
+    "fee": "60€",
+    "status": "offen"
+  },
+  {
+    "id": "27-3.06",
+    "title": "Systemisch führen",
+    "url": "https://www.caritas-ac.de/fort-und-weiterbildung/fortbildung/systemisch-fuehren-ad03ae1f-2bb1-4bb7-8ca9-d7e59ac893cc",
+    "date": "22.11.2027 - 24.11.2027",
+    "place": "Akademie des Bistums Aachen Leonhardstr. 18-20 52064 Aachen",
+    "fee": "590,00 Euro",
+    "status": "offen"
+  },
+  {
+    "id": "27-2.09",
+    "title": "Update Gemeinnützigkeit 2027",
+    "url": "https://www.caritas-ac.de/fort-und-weiterbildung/fortbildung/update-gemeinnuetzigkeit-2027-417c6d6a-91e1-4a4b-9509-cc4812100abf",
+    "date": "25.11.2027",
+    "place": "Online",
+    "fee": "50,00 Euro",
+    "status": "offen"
+  },
+  {
+    "id": "27-1.06",
+    "title": "Psychologische Sicherheit im Team",
+    "url": "https://www.caritas-ac.de/fort-und-weiterbildung/fortbildung/psychologische-sicherheit-im-team-5729cfa8-354c-4f21-9f0a-523156dfd064",
+    "date": "07.12.2027",
+    "place": "Akademie des Bistums Aachen Leonhardstr. 18-20 52064 Aachen",
+    "fee": "170,00 Euro",
     "status": "offen"
   }
 ]
