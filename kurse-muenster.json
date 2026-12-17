@@ -131,7 +131,7 @@
     "date": "19. Mai 2027, 09:00 - 17:00 Uhr",
     "place": "Wasserburg Rindern Heimvolkshochschule Kleve Wasserburgallee 120 47533 Kleve",
     "fee": "Kostenfrei, inkl. Verpflegung",
-    "status": "Plätze verfügbar",
+    "status": "Wenige Plätze",
     "id": "V000001353"
   },
   {
@@ -167,7 +167,7 @@
     "date": "19. Feb. 2027, 09:00 - 17:00 Uhr",
     "place": "Heimvolkshochschule Gottfried-Könzgen Haltern am See Annaberg 40 45721 Haltern am See",
     "fee": "Kostenfrei, inkl. Verpflegung",
-    "status": "Wenige Plätze",
+    "status": "Ausgebucht (Warteliste)",
     "id": "V000001346"
   },
   {
@@ -644,7 +644,7 @@
     "date": "09. Nov. 2027, 09:00 - 17:00 Uhr",
     "place": "Kolping-Bildungsstätte Coesfeld GmbH Coesfeld Gerlever Weg 1 48653 Coesfeld",
     "fee": "Kostenfrei, inkl. Verpflegung",
-    "status": "Plätze verfügbar",
+    "status": "Wenige Plätze",
     "id": "V000001351"
   },
   {

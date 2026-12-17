@@ -24,7 +24,7 @@
     "date": "Di., 12.01.2027, 09:30 Uhr - Mi. 13.01.2027 14:00 Uhr",
     "place": "Klinik St. Ursula, Winterberg",
     "fee": "190,00 €",
-    "status": "Es sind noch 3 Plätze frei"
+    "status": "Es sind noch 2 Plätze frei"
   },
   {
     "id": "U8031BE_01",
@@ -51,7 +51,7 @@
     "date": "Di., 02.02.2027, 09:00 Uhr - 16:00 Uhr",
     "place": "Kommende Dortmund",
     "fee": "195,00 €",
-    "status": "Es sind noch 12 Plätze frei"
+    "status": "Es sind noch 9 Plätze frei"
   },
   {
     "id": "U8031BE600",
@@ -61,15 +61,6 @@
     "place": "Paderborn, Schwerte, Bestwig",
     "fee": "2000,00 €",
     "status": "Es sind noch 8 Plätze frei"
-  },
-  {
-    "id": "U80POK_02C",
-    "title": "Feedbackkultur in Teams",
-    "url": "https://www.helfenmitprofil.de/programm/personalentwicklung-kommunikation/kw/bereich/kursdetails/kurs/U80POK_02C/kursname/Feedbackkultur%20in%20Teams/kategorie-id/7",
-    "date": "Mi., 10.02.2027, 09:00 Uhr - Do. 11.02.2027 17:00 Uhr",
-    "place": "Haus Maria Immaculata, Paderborn",
-    "fee": "390,00 €",
-    "status": "Es sind noch 11 Plätze frei"
   },
   {
     "id": "U80POK_02F",
@@ -87,7 +78,7 @@
     "date": "Mi., 17.02.2027, 10:00 Uhr - Fr. 19.02.2027 14:30 Uhr",
     "place": "Hotel Aspethera, Paderborn",
     "fee": "520,00 €",
-    "status": "Es sind noch 10 Plätze frei"
+    "status": "Es sind noch 7 Plätze frei"
   },
   {
     "id": "U80POK_02A",
@@ -144,15 +135,6 @@
     "status": "Es sind noch 6 Plätze frei"
   },
   {
-    "id": "U80POK_02E",
-    "title": "17. Paderborner Caritas.diskurs Ethik",
-    "url": "https://www.helfenmitprofil.de/programm/altenhilfe-hospiz/kw/bereich/kursdetails/kurs/U80POK_02E/kursname/17%20Paderborner%20Caritasdiskurs%20Ethik/kategorie-id/2",
-    "date": "Do., 25.02.2027, 09:00 Uhr - 16:00 Uhr",
-    "place": "Liborianum, Paderborn",
-    "fee": "140,00 €",
-    "status": "Es sind noch 63 Plätze frei"
-  },
-  {
     "id": "U8031BE003",
     "title": "Anwendungstag ICF",
     "url": "https://www.helfenmitprofil.de/programm/tageseinrichtungen-fuer-kinder/kw/bereich/kursdetails/kurs/U8031BE003/kursname/Anwendungstag%20ICF/kategorie-id/10",
@@ -168,7 +150,7 @@
     "date": "Do., 04.03.2027, 09:00 Uhr - Fr. 05.03.2027 17:00 Uhr",
     "place": "Katholische Akademie, Schwerte",
     "fee": "350,00 €",
-    "status": "Es sind noch 14 Plätze frei"
+    "status": "Es sind noch 12 Plätze frei"
   },
   {
     "id": "U8031BE100",
@@ -214,6 +196,15 @@
     "place": "Katholische Akademie, Schwerte",
     "fee": "140,00 €",
     "status": "Es sind noch 20 Plätze frei"
+  },
+  {
+    "id": "U80BFD_03A",
+    "title": "BasisPlus-Schulung zur Prävention sexualisierter Gewalt",
+    "url": "https://www.helfenmitprofil.de/programm/bundesfreiwilligendienst/kw/bereich/kursdetails/kurs/U80BFD_03A/kursname/BasisPlus-Schulung%20zur%20Praevention%20sexualisierter%20Gewalt/kategorie-id/15",
+    "date": "Do., 11.03.2027, 09:30 Uhr - 16:30 Uhr",
+    "place": "Caritasverband für das Erzbistum Paderborn e.V.",
+    "fee": "60,00 €",
+    "status": "Es sind noch 19 Plätze frei"
   },
   {
     "id": "U8031BE008",
