@@ -60,7 +60,7 @@
     "date": "Mi., 03.02.2027, 09:00 Uhr - Mi. 17.11.2027 17:00 Uhr",
     "place": "Paderborn, Schwerte, Bestwig",
     "fee": "2000,00 €",
-    "status": "Es sind noch 8 Plätze frei"
+    "status": "Es sind noch 7 Plätze frei"
   },
   {
     "id": "U80POK_02F",
@@ -106,15 +106,6 @@
     "place": "Onlineangebot",
     "fee": "80,00 €",
     "status": "Es sind noch 5 Plätze frei"
-  },
-  {
-    "id": "U8031BE140",
-    "title": "Qualitätsentwicklung im Team – Praktische Methoden für die nachhaltige Umsetzung",
-    "url": "https://www.helfenmitprofil.de/programm/tageseinrichtungen-fuer-kinder/kw/bereich/kursdetails/kurs/U8031BE140/kursname/Qualitaetsentwicklung%20im%20Team%20Praktische%20Methoden%20fuer%20die%20nachhaltige%20Umsetzung/kategorie-id/10",
-    "date": "Mo., 22.02.2027, 09:00 Uhr - 17:00 Uhr",
-    "place": "Kommende Dortmund",
-    "fee": "130,00 €",
-    "status": "Es sind noch 10 Plätze frei"
   },
   {
     "id": "U80FTB_02A",
@@ -258,7 +249,7 @@
     "date": "Di., 20.04.2027, 09:00 Uhr - Mi. 21.04.2027 17:00 Uhr",
     "place": "Katholische Akademie, Schwerte",
     "fee": "220,00 €",
-    "status": "Es sind noch 19 Plätze frei"
+    "status": "Es sind noch 18 Plätze frei"
   },
   {
     "id": "U8031BE025",
