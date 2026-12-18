@@ -69,7 +69,7 @@
     "date": "Fr., 12.02.2027, 17:00 Uhr - So. 14.02.2027 14:00 Uhr",
     "place": "Haus am Eulenspiegel, Rüthen",
     "fee": "75,00 €",
-    "status": "Es sind noch 11 Plätze frei"
+    "status": "Es sind noch 7 Plätze frei"
   },
   {
     "id": "U80F2AV057",
@@ -87,7 +87,7 @@
     "date": "Mi., 17.02.2027, 09:00 Uhr - Do. 18.02.2027 17:00 Uhr",
     "place": "Liborianum, Paderborn",
     "fee": "490,00 €",
-    "status": "Es sind noch 3 Plätze frei"
+    "status": "Es sind noch 2 Plätze frei"
   },
   {
     "id": "U80FIDI02A",
@@ -192,9 +192,9 @@
     "id": "U80BFD_03A",
     "title": "BasisPlus-Schulung zur Prävention sexualisierter Gewalt",
     "url": "https://www.helfenmitprofil.de/programm/bundesfreiwilligendienst/kw/bereich/kursdetails/kurs/U80BFD_03A/kursname/BasisPlus-Schulung%20zur%20Praevention%20sexualisierter%20Gewalt/kategorie-id/15",
-    "date": "Do., 11.03.2027, 09:30 Uhr - 16:30 Uhr",
+    "date": "Do., 11.03.2027, 09:00 Uhr - 16:30 Uhr",
     "place": "Caritasverband für das Erzbistum Paderborn e.V.",
-    "fee": "60,00 €",
+    "fee": "65,00 €",
     "status": "Es sind noch 19 Plätze frei"
   },
   {
@@ -222,7 +222,7 @@
     "date": "Mi., 17.03.2027, 09:00 Uhr - Do. 18.03.2027 17:00 Uhr",
     "place": "Haus Maria Immaculata, Paderborn",
     "fee": "400,00 €",
-    "status": "Es sind noch 9 Plätze frei"
+    "status": "Es sind noch 8 Plätze frei"
   },
   {
     "id": "U80POK_04A",
@@ -427,8 +427,8 @@
     "title": "Erfolgreiches Office-Management",
     "url": "https://www.helfenmitprofil.de/programm/personalentwicklung-kommunikation/kw/bereich/kursdetails/kurs/V80POK_11A/kursname/Erfolgreiches%20Office-Management/kategorie-id/7",
     "date": "Di., 09.11.2027, 09:00 Uhr - Mi. 10.11.2027 17:00 Uhr",
-    "place": "Haus Maria Immaculata, Paderborn",
-    "fee": "420,00 €",
+    "place": "Liborianum, Paderborn",
+    "fee": "490,00 €",
     "status": "Es sind noch 13 Plätze frei"
   },
   {
