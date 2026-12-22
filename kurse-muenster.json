@@ -810,15 +810,6 @@
     "id": "V000001455"
   },
   {
-    "url": "https://fortbildung.caritas-muenster.de/luft-fuer-die-seele.-inseltage-auf-norderney/v000001178",
-    "title": "Luft für die Seele. Inseltage auf Norderney",
-    "date": "22. Feb. 2027 - 26. Feb. 2027",
-    "place": "Gästehaus Caritas Inseloase Norderney Marienstraße 18 26548 Norderney",
-    "fee": "pro Teilnehmer*in\n590,00 € (inkl. Unterkunft/Verpflegung) für Mitgliedseinrichtungen des DiCV im Bistum Münster\n649,00 € (inkl. Unterkunft/Verpflegung) für Partner im Bistum Münster\n708,00 € (inkl. Unterkunft/Verpflegung) für alle Anderen\n\nDie An- und Abreise ist nicht im Betrag inbegriffen.",
-    "status": "Plätze verfügbar",
-    "id": "V000001178"
-  },
-  {
     "url": "https://fortbildung.caritas-muenster.de/schreibwerkstatt-gewaltschutzkonzepte-fuer-frauenhaeuser-und-frauenberatungsstellen/v000001477",
     "title": "Schreibwerkstatt Gewaltschutzkonzepte für Frauenhäuser und Frauenberatungsstellen",
     "date": "03. Feb. 2027, 10:00 - 16:00 Uhr",
@@ -1141,5 +1132,32 @@
     "fee": "5.630,00 € pro Person (inkl. Verpflegung)",
     "status": "Anmeldung deaktiviert",
     "id": "V000001501"
+  },
+  {
+    "url": "https://fortbildung.caritas-muenster.de/4.-altenhilfekongress/v000001560",
+    "title": "4. Altenhilfekongress",
+    "date": "11. Mai 2027, 09:15 - 16:30 Uhr",
+    "place": "Franz Hitze Haus Münster Kardinal-von-Galen-Ring 50 48149 Münster",
+    "fee": "175 € pro Person (inkl. Verpflegung)",
+    "status": "Plätze verfügbar",
+    "id": "V000001560"
+  },
+  {
+    "url": "https://fortbildung.caritas-muenster.de/ethische-fallbesprechung/v000001567",
+    "title": "Ethische Fallbesprechung",
+    "date": "10. Juni 2027 - 13. Okt. 2027",
+    "place": "Kolping-Bildungsstätte Coesfeld GmbH Coesfeld Gerlever Weg 1 48653 Coesfeld",
+    "fee": "pro Teilnehmer*in\n390,00 € (inkl. Verpflegung) für Mitgliedseinrichtungen des DiCV im Bistum Münster\n429,00 € (inkl. Verpflegung) für Partner im Bistum Münster\n468,00 € (inkl. Verpflegung) für alle Anderen",
+    "status": "Plätze verfügbar",
+    "id": "V000001567"
+  },
+  {
+    "url": "https://fortbildung.caritas-muenster.de/qualifizierung-fuer-schulungsreferent-innen-fuer-praeventionsschulungen/v000001495",
+    "title": "Qualifizierung für Schulungsreferent*innen für Präventionsschulungen",
+    "date": "15. Sept. 2027, 09:30 Uhr - 21. Okt. 2027, 16:30 Uhr",
+    "place": "",
+    "fee": "729,00 € (inkl. Verpflegung) für Mitgliedseinrichtungen des DiCV Münster\n799 € (inkl. Verpflegung) für Partner im Bistum Münster\n835,00 € (inkl. Verpflegung) für Nicht-Mitglieder (alle Anderen)",
+    "status": "Plätze verfügbar",
+    "id": "V000001495"
   }
 ]

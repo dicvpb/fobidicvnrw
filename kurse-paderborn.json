@@ -42,7 +42,7 @@
     "date": "Mo., 25.01.2027, 09:00 Uhr - 16:00 Uhr",
     "place": "Onlineangebot",
     "fee": "80,00 €",
-    "status": "Es sind noch 14 Plätze frei"
+    "status": "Es sind noch 13 Plätze frei"
   },
   {
     "id": "U80POK_02D",
@@ -78,7 +78,7 @@
     "date": "Mi., 17.02.2027, 10:00 Uhr - Fr. 19.02.2027 14:30 Uhr",
     "place": "Hotel Aspethera, Paderborn",
     "fee": "520,00 €",
-    "status": "Es sind noch 6 Plätze frei"
+    "status": "Es sind noch 7 Plätze frei"
   },
   {
     "id": "U80POK_02A",
@@ -87,7 +87,7 @@
     "date": "Mi., 17.02.2027, 09:00 Uhr - Do. 18.02.2027 17:00 Uhr",
     "place": "Liborianum, Paderborn",
     "fee": "490,00 €",
-    "status": "Es sind noch 2 Plätze frei"
+    "status": "Es ist noch 1 Platz frei"
   },
   {
     "id": "U80FIDI02A",
@@ -105,7 +105,7 @@
     "date": "Mo., 22.02.2027, 09:00 Uhr - 16:30 Uhr",
     "place": "Onlineangebot",
     "fee": "80,00 €",
-    "status": "Es sind noch 5 Plätze frei"
+    "status": "Es sind noch 6 Plätze frei"
   },
   {
     "id": "U80FTB_02A",
@@ -123,7 +123,7 @@
     "date": "Mi., 24.02.2027, 09:00 Uhr - Do. 25.02.2027 17:00 Uhr",
     "place": "Hotel Susato, Soest",
     "fee": "490,00 €",
-    "status": "Es sind noch 6 Plätze frei"
+    "status": "Es sind noch 5 Plätze frei"
   },
   {
     "id": "U8031BE003",
@@ -135,13 +135,22 @@
     "status": "Es sind noch 16 Plätze frei"
   },
   {
+    "id": "U80CACA03A",
+    "title": "Webseminar: Meinen Rucksack der Resilienz packen",
+    "url": "https://www.helfenmitprofil.de/programm/ehrenamt/kw/bereich/kursdetails/kurs/U80CACA03A/kursname/Webseminar%20Meinen%20Rucksack%20der%20Resilienz%20packen/kategorie-id/22",
+    "date": "Mi., 03.03.2027, 09:00 Uhr - 12:00 Uhr",
+    "place": "Onlineangebot",
+    "fee": "50,00 €",
+    "status": "Anmeldungen über den CaritasCampus:https://www.caritas-campus.de/detail.php?nr=6973"
+  },
+  {
     "id": "U8031BE014",
     "title": "Kinder mit autistischen Verhaltensweisen verstehen, begleiten und fördern",
     "url": "https://www.helfenmitprofil.de/programm/tageseinrichtungen-fuer-kinder/kw/bereich/kursdetails/kurs/U8031BE014/kursname/Kinder%20mit%20autistischen%20Verhaltensweisen%20verstehen%20begleiten%20und%20foerdern/kategorie-id/10",
     "date": "Do., 04.03.2027, 09:00 Uhr - Fr. 05.03.2027 17:00 Uhr",
     "place": "Katholische Akademie, Schwerte",
     "fee": "350,00 €",
-    "status": "Es sind noch 12 Plätze frei"
+    "status": "Es sind noch 10 Plätze frei"
   },
   {
     "id": "U8031BE100",
@@ -402,7 +411,16 @@
     "date": "Fr., 20.08.2027, 13:00 Uhr - Di. 24.08.2027 14:00 Uhr",
     "place": "Lechquellengebirge",
     "fee": "650,00 €",
-    "status": "Es sind noch 5 Plätze frei"
+    "status": "Es sind noch 6 Plätze frei"
+  },
+  {
+    "id": "V80CACA09A",
+    "title": "Basiskurs Ehrenamtskoordination 2027",
+    "url": "https://www.helfenmitprofil.de/programm/ehrenamt/kw/bereich/kursdetails/kurs/V80CACA09A/kursname/Basiskurs%20Ehrenamtskoordination%202027/kategorie-id/22",
+    "date": "Mi., 22.09.2027, 09:30 Uhr - Do. 11.11.2027 20:30 Uhr",
+    "place": "Katholische Akademie, Schwerte",
+    "fee": "675,00 €",
+    "status": "Anmeldungen über den CaritasCampus:https://www.caritas-campus.de/detail.php?nr=6189"
   },
   {
     "id": "V80POK_10C",
@@ -447,6 +465,6 @@
     "date": "Di., 16.11.2027, 18:00 Uhr - Sa. 20.11.2027 10:00 Uhr",
     "place": "Gästehaus Germania, Wangerooge",
     "fee": "670,00 €",
-    "status": "Es sind noch 9 Plätze frei"
+    "status": "Es sind noch 8 Plätze frei"
   }
 ]
