@@ -78,7 +78,7 @@
     "date": "Mi., 17.02.2027, 10:00 Uhr - Fr. 19.02.2027 14:30 Uhr",
     "place": "Hotel Aspethera, Paderborn",
     "fee": "520,00 €",
-    "status": "Es sind noch 7 Plätze frei"
+    "status": "Es sind noch 5 Plätze frei"
   },
   {
     "id": "U80POK_02A",
@@ -324,6 +324,15 @@
     "status": "Es sind noch 15 Plätze frei"
   },
   {
+    "id": "U80POK_05D",
+    "title": "In Führung bleiben: Stimmworkshop",
+    "url": "https://www.helfenmitprofil.de/programm/kw/bereich/kursdetails/kurs/U80POK_05D/kursname/In%20Fuehrung%20bleiben%20Stimmworkshop/kategorie-id/",
+    "date": "Di., 18.05.2027, 09:00 Uhr - 16:00 Uhr",
+    "place": "Hotel Susato, Soest",
+    "fee": "250,00 €",
+    "status": "Es sind noch 20 Plätze frei"
+  },
+  {
     "id": "U80POK_05B",
     "title": "Grundlagen: Selbstmanagement - strukturiert arbeiten - Überblick behalten",
     "url": "https://www.helfenmitprofil.de/programm/personalentwicklung-kommunikation/kw/bereich/kursdetails/kurs/U80POK_05B/kursname/Grundlagen%20Selbstmanagement%20-%20strukturiert%20arbeiten%20-%20UEberblick%20behalten/kategorie-id/7",
@@ -384,7 +393,7 @@
     "date": "Mo., 21.06.2027, 11:00 Uhr - Do. 24.06.2027 15:00 Uhr",
     "place": "Geistliches Zentrum Franziskus; Salzkotten",
     "fee": "695,00 €",
-    "status": "Es sind noch 5 Plätze frei"
+    "status": "Es sind noch 4 Plätze frei"
   },
   {
     "id": "U80POK_06E",
@@ -412,6 +421,15 @@
     "place": "Lechquellengebirge",
     "fee": "650,00 €",
     "status": "Es sind noch 6 Plätze frei"
+  },
+  {
+    "id": "U80POK_09A",
+    "title": "In Führung bleiben: Mnemotechniken",
+    "url": "https://www.helfenmitprofil.de/programm/kw/bereich/kursdetails/kurs/U80POK_09A/kursname/In%20Fuehrung%20bleiben%20Mnemotechniken/kategorie-id/",
+    "date": "Do., 09.09.2027, 09:00 Uhr - 16:00 Uhr",
+    "place": "Hotel Susato, Soest",
+    "fee": "250,00 €",
+    "status": "Es sind noch 20 Plätze frei"
   },
   {
     "id": "V80CACA09A",
@@ -465,6 +483,6 @@
     "date": "Di., 16.11.2027, 18:00 Uhr - Sa. 20.11.2027 10:00 Uhr",
     "place": "Gästehaus Germania, Wangerooge",
     "fee": "670,00 €",
-    "status": "Es sind noch 8 Plätze frei"
+    "status": "Es sind noch 7 Plätze frei"
   }
 ]

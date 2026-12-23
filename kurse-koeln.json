@@ -315,15 +315,6 @@
     "url": "https://www.caritas-campus.de/detail.php?nr=6855"
   },
   {
-    "id": "13227-005",
-    "title": "Dauernd Wurst ist irgendwie Käse: Pflanzenpower für Frühstück, Abendessen und Sitzungsverpflegung",
-    "date": "2027-04-07",
-    "place": "Web-Seminar mit Zoom",
-    "fee": "Intern: 45.00 Extern: 54.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=6213"
-  },
-  {
     "id": "21827-028",
     "title": "Systemische Methodenschätze Teil 1",
     "date": "2027-02-02",
@@ -1042,6 +1033,15 @@
     "fee": "Intern: 65.00 Extern: 80.00",
     "status": "Angebot buchbar",
     "url": "https://www.caritas-campus.de/detail.php?nr=6681"
+  },
+  {
+    "id": "21827-045",
+    "title": "Herausforderndes Verhalten bei Kindern und Jugendlichen",
+    "date": "2027-03-04",
+    "place": "MedienCampus Nikolaus-Groß-Haus Lilienthalstr. 11 51103 Köln (Kalk)",
+    "fee": "Intern: 90.00 Extern: 90.00",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=6985"
   },
   {
     "id": "24827-007",
@@ -1789,6 +1789,15 @@
     "fee": "Intern: 95.00 Extern: 115.00",
     "status": "Angebot buchbar",
     "url": "https://www.caritas-campus.de/detail.php?nr=6925"
+  },
+  {
+    "id": "13227-005",
+    "title": "Dauernd Wurst ist irgendwie Käse: Pflanzenpower für Frühstück, Abendessen und Sitzungsverpflegung",
+    "date": "2027-04-07",
+    "place": "Web-Seminar mit Zoom",
+    "fee": "Intern: 45.00 Extern: 54.00",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=6213"
   },
   {
     "id": "24027-010",
@@ -3087,6 +3096,15 @@
     "url": "https://www.caritas-campus.de/detail.php?nr=6341"
   },
   {
+    "id": "23327-024",
+    "title": "Das papierlose Büro – so schaffen Sie den Umstieg",
+    "date": "2027-05-25",
+    "place": "CaritasCampus Georgstr. 7 50676 Köln",
+    "fee": "Intern: 210.00 Extern: 250.00",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=6911"
+  },
+  {
     "id": "23327-007",
     "title": "War's das – dann kann ich jetzt gehen?",
     "date": "2027-05-31",
@@ -3402,6 +3420,15 @@
     "url": "https://www.caritas-campus.de/detail.php?nr=6951"
   },
   {
+    "id": "21827-044",
+    "title": "Armutsensibles Handeln",
+    "date": "2027-06-09",
+    "place": "Tagungs- und Gästehaus St. Georg Rolandstr. 61 50677 Köln",
+    "fee": "Intern: 0.00 Extern: 0.00",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=6984"
+  },
+  {
     "id": "24627-019",
     "title": "Ist das denn noch normal?",
     "date": "2027-06-10",
@@ -3481,6 +3508,15 @@
     "fee": "Intern: 150.00 Extern: 180.00",
     "status": "Angebot buchbar",
     "url": "https://www.caritas-campus.de/detail.php?nr=6743"
+  },
+  {
+    "id": "21827-046",
+    "title": "Bewegte Wertebildung und sozialkooperative Spiele",
+    "date": "2027-06-16",
+    "place": "Jugendbildungsstätte Haus Altenberg e.V. Ludwig-Wolker-Str. 12 51519 Odenthal-Altenberg",
+    "fee": "Intern: 50.00 Extern: 50.00",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=6986"
   },
   {
     "id": "23327-006",
