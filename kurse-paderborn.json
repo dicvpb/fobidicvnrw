@@ -42,7 +42,7 @@
     "date": "Mo., 25.01.2027, 09:00 Uhr - 16:00 Uhr",
     "place": "Onlineangebot",
     "fee": "80,00 €",
-    "status": "Es sind noch 13 Plätze frei"
+    "status": "Es sind noch 11 Plätze frei"
   },
   {
     "id": "U80POK_02D",
@@ -78,7 +78,7 @@
     "date": "Mi., 17.02.2027, 10:00 Uhr - Fr. 19.02.2027 14:30 Uhr",
     "place": "Hotel Aspethera, Paderborn",
     "fee": "520,00 €",
-    "status": "Es sind noch 5 Plätze frei"
+    "status": "Es sind noch 7 Plätze frei"
   },
   {
     "id": "U80POK_02A",
@@ -87,7 +87,7 @@
     "date": "Mi., 17.02.2027, 09:00 Uhr - Do. 18.02.2027 17:00 Uhr",
     "place": "Liborianum, Paderborn",
     "fee": "490,00 €",
-    "status": "Es ist noch 1 Platz frei"
+    "status": "Anmeldung auf Warteliste"
   },
   {
     "id": "U80FIDI02A",
@@ -123,7 +123,7 @@
     "date": "Mi., 24.02.2027, 09:00 Uhr - Do. 25.02.2027 17:00 Uhr",
     "place": "Hotel Susato, Soest",
     "fee": "490,00 €",
-    "status": "Es sind noch 5 Plätze frei"
+    "status": "Es sind noch 4 Plätze frei"
   },
   {
     "id": "U8031BE003",
@@ -285,7 +285,7 @@
     "date": "Mi., 28.04.2027, 08:30 Uhr - 15:30 Uhr",
     "place": "Onlineangebot",
     "fee": "80,00 €",
-    "status": "Es sind noch 18 Plätze frei"
+    "status": "Es sind noch 17 Plätze frei"
   },
   {
     "id": "U80POK_04B",
@@ -423,9 +423,9 @@
     "status": "Es sind noch 6 Plätze frei"
   },
   {
-    "id": "U80POK_09A",
+    "id": "V80POK_09B",
     "title": "In Führung bleiben: Mnemotechniken",
-    "url": "https://www.helfenmitprofil.de/programm/kw/bereich/kursdetails/kurs/U80POK_09A/kursname/In%20Fuehrung%20bleiben%20Mnemotechniken/kategorie-id/",
+    "url": "https://www.helfenmitprofil.de/programm/kw/bereich/kursdetails/kurs/V80POK_09B/kursname/In%20Fuehrung%20bleiben%20Mnemotechniken/kategorie-id/",
     "date": "Do., 09.09.2027, 09:00 Uhr - 16:00 Uhr",
     "place": "Hotel Susato, Soest",
     "fee": "250,00 €",
