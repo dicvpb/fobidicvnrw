@@ -1917,6 +1917,15 @@
     "url": "https://www.caritas-campus.de/detail.php?nr=6647"
   },
   {
+    "id": "21827-009",
+    "title": "Emotionsfokussierte Therapie (EFT)",
+    "date": "2027-04-08",
+    "place": "CaritasCampus Georgstr. 7 50676 Köln",
+    "fee": "Intern: 110.00 Extern: 140.00",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=6657"
+  },
+  {
     "id": "23827-004",
     "title": "Künstliche Intelligenz und Verantwortung",
     "date": "2027-04-08",
@@ -2806,6 +2815,15 @@
     "fee": "Intern: 105.00 Extern: 130.00",
     "status": "Angebot buchbar",
     "url": "https://www.caritas-campus.de/detail.php?nr=6224"
+  },
+  {
+    "id": "24827-038",
+    "title": "Kinder vor (sexualisierter) Gewalt schützen – Basis Plus",
+    "date": "2027-05-10",
+    "place": "CaritasCampus Georgstr. 7 50676 Köln",
+    "fee": "Intern: 120.00 Extern: 145.00",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=6422"
   },
   {
     "id": "24727-099",
@@ -3769,33 +3787,6 @@
     "fee": "Intern: 180.00 Extern: 216.00",
     "status": "Angebot buchbar",
     "url": "https://www.caritas-campus.de/detail.php?nr=6765"
-  },
-  {
-    "id": "24427-035",
-    "title": "Gelingende Fehlerkultur entwickeln: Kinderschutz im Team stärken",
-    "date": "2027-06-28",
-    "place": "Web-Seminar mit Zoom",
-    "fee": "Intern: 80.00 Extern: 20.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=6851"
-  },
-  {
-    "id": "23927-017",
-    "title": "Her mit dem schönen Leben!",
-    "date": "2027-06-30",
-    "place": "CaritasCampus Georgstr. 7 50676 Köln",
-    "fee": "Intern: 440.00 Extern: 528.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=6241"
-  },
-  {
-    "id": "24027-048",
-    "title": "Gönne Dich Dir selbst – Da bin ich ganz bei mir",
-    "date": "2027-06-30",
-    "place": "Kardinal-Schulte-Haus Overather Straße 51-53 51429 Bergisch Gladbach",
-    "fee": "Intern: 210.00 Extern: 260.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=6405"
   },
   {
     "id": "24027-049",
