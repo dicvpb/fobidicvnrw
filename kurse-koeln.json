@@ -477,6 +477,15 @@
     "url": "https://www.caritas-campus.de/detail.php?nr=6511"
   },
   {
+    "id": "23827-003",
+    "title": "Der richtige Prompt",
+    "date": "2027-02-16",
+    "place": "Web-Seminar mit Zoom",
+    "fee": "Intern: 70.00 Extern: 84.00",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=6659"
+  },
+  {
     "id": "23827-012",
     "title": "Hallo ChatGPT! Erste Schritte, einfach erklärt",
     "date": "2027-02-16",
@@ -520,24 +529,6 @@
     "fee": "Intern: 60.00 Extern: 85.00",
     "status": "Angebot buchbar",
     "url": "https://www.caritas-campus.de/detail.php?nr=6582"
-  },
-  {
-    "id": "24727-021",
-    "title": "Wenn ein Pflaster nicht ausreicht – Hilfe bei seelischen Verletzungen",
-    "date": "2027-02-18",
-    "place": "CVJM Düsseldorf Graf-Adolf-Str. 102 40210 Düsseldorf",
-    "fee": "Intern: 150.00 Extern: 200.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=6339"
-  },
-  {
-    "id": "24527-006",
-    "title": "Selbstsicher auftreten – Wirkungsvoll kommunizieren",
-    "date": "2027-02-18",
-    "place": "MedienCampus Nikolaus-Groß-Haus Lilienthalstr. 11 51103 Köln (Kalk)",
-    "fee": "Intern: 210.00 Extern: 260.00",
-    "status": "Angebot buchbar",
-    "url": "https://www.caritas-campus.de/detail.php?nr=6451"
   },
   {
     "id": "24727-082",
@@ -1321,6 +1312,24 @@
     "fee": "Intern: 105.00 Extern: 130.00",
     "status": "Angebot buchbar",
     "url": "https://www.caritas-campus.de/detail.php?nr=6602"
+  },
+  {
+    "id": "23827-027",
+    "title": "Reels – Kurzvideos für Social Media erstellen",
+    "date": "2027-03-11",
+    "place": "Web-Seminar mit Zoom",
+    "fee": "Intern: 75.00 Extern: 90.00",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=6825"
+  },
+  {
+    "id": "21827-042",
+    "title": "Supervision der Leitungen der Erziehungs- und Familienberatung im Erzbistum Köln",
+    "date": "2027-03-11",
+    "place": "CaritasCampus Georgstr. 7 50676 Köln",
+    "fee": "Intern: 370.00 Extern: 370.00",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=6964"
   },
   {
     "id": "24827-024",
@@ -4021,6 +4030,15 @@
     "fee": "Intern: 95.00 Extern: 115.00",
     "status": "Angebot buchbar",
     "url": "https://www.caritas-campus.de/detail.php?nr=6273"
+  },
+  {
+    "id": "24827-029",
+    "title": "Kinder vor (sexualisierter) Gewalt schützen – Basis Plus",
+    "date": "2027-09-03",
+    "place": "Forum der Kath. Kirchengemeinde St. Chrysanthus und Daria Breidenhofer Str. 1 42781 Haan",
+    "fee": "Intern: 120.00 Extern: 145.00",
+    "status": "Angebot buchbar",
+    "url": "https://www.caritas-campus.de/detail.php?nr=6277"
   },
   {
     "id": "24627-001",
